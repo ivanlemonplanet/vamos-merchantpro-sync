@@ -6,5 +6,6 @@ __pycache__/
 venv/
 .venv/
 *.xml
+current_supplier_products.json
 !category_map.json
 
