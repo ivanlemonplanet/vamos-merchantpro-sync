@@ -1,0 +1,37 @@
+name: Vamos Toys & Karcher Update Prices and Stock
+
+on:
+  schedule:
+    # Pokreće se na svaka 2 sata u 30. minutu (razmaknuto od Officecom-a i DekorDom-a)
+    - cron: '30 */2 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-stock:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run price and stock update for Vamos
+        env:
+          VAMOS_API_BASE_URL: ${{ secrets.VAMOS_API_BASE_URL }}
+          VAMOS_API_KEY: ${{ secrets.VAMOS_API_KEY }}
+          MERCHANTPRO_SHOP_DOMAIN: ${{ secrets.MERCHANTPRO_SHOP_DOMAIN }}
+          MERCHANTPRO_API_USER: ${{ secrets.MERCHANTPRO_API_USER }}
+          MERCHANTPRO_API_PASSWORD: ${{ secrets.MERCHANTPRO_API_PASSWORD }}
+          VAMOS_SUPPLIER_ID: ${{ secrets.VAMOS_SUPPLIER_ID }}
+          PRICE_MARGIN: ${{ secrets.PRICE_MARGIN }}
+        run: python update_prices_stock.py --live

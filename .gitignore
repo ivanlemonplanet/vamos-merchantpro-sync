@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+venv/
+.venv/
+*.xml
+!category_map.json
+
