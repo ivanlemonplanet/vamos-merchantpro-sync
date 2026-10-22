@@ -1,0 +1,4322 @@
+[
+  {
+    "id": 132334,
+    "sku": "AN1",
+    "category": "Kreativni setovi",
+    "current_name": "Bakugan-Velika bojanka",
+    "optimized_name": "Bakugan Velika bojanka",
+    "changed": "DA"
+  },
+  {
+    "id": 132298,
+    "sku": "AQ10420",
+    "category": "Kreativni setovi",
+    "current_name": "AQUA SAND 1:1",
+    "optimized_name": "Aqua sand 1:1",
+    "changed": "DA"
+  },
+  {
+    "id": 132913,
+    "sku": "AS12054",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje - Fantasy",
+    "optimized_name": "Set za crtanje Fantasy",
+    "changed": "DA"
+  },
+  {
+    "id": 132912,
+    "sku": "AS12061",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje - Dinosaurus",
+    "optimized_name": "Set za crtanje Dinosaurus",
+    "changed": "DA"
+  },
+  {
+    "id": 132469,
+    "sku": "AS27119",
+    "category": "IGRAČKE",
+    "current_name": "GIGA BLOCK 5 IN 1 PJ MASKS",
+    "optimized_name": "Giga block 5 in 1 pj masks",
+    "changed": "DA"
+  },
+  {
+    "id": 132471,
+    "sku": "AS27379",
+    "category": "Kreativni setovi",
+    "current_name": "Set za bojenje-Spiderman",
+    "optimized_name": "Set za bojenje Spider-Man",
+    "changed": "DA"
+  },
+  {
+    "id": 132470,
+    "sku": "AS27386",
+    "category": "Kreativni setovi",
+    "current_name": "Bojanka 4 u 1-Cars",
+    "optimized_name": "Bojanka 4 u 1 Disney Cars",
+    "changed": "DA"
+  },
+  {
+    "id": 132479,
+    "sku": "AS27485",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Sonic",
+    "optimized_name": "Set za crtanje 5 u 1 Sonic",
+    "changed": "DA"
+  },
+  {
+    "id": 132478,
+    "sku": "AS27492",
+    "category": "Kreativni setovi",
+    "current_name": "Giga block 5 u 1 - Minnie",
+    "optimized_name": "Giga block 5 u 1 Minnie",
+    "changed": "DA"
+  },
+  {
+    "id": 132476,
+    "sku": "AS27508",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Frozen",
+    "optimized_name": "Set za crtanje 5 u 1 Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 132474,
+    "sku": "AS27515",
+    "category": "Kreativni setovi",
+    "current_name": "Giga block 5 u 1 - Pepa Prase",
+    "optimized_name": "Giga block 5 u 1 Pepa Prase",
+    "changed": "DA"
+  },
+  {
+    "id": 132480,
+    "sku": "AS27522",
+    "category": "Kreativni setovi",
+    "current_name": "Giga block 5 u 1 - Spiderman",
+    "optimized_name": "Giga block 5 u 1 Spider-Man",
+    "changed": "DA"
+  },
+  {
+    "id": 132475,
+    "sku": "AS27539",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Svet dinosaurusa",
+    "optimized_name": "Set za crtanje 5 u 1 Svet dinosaurusa",
+    "changed": "DA"
+  },
+  {
+    "id": 132477,
+    "sku": "AS27546",
+    "category": "Kreativni setovi",
+    "current_name": "Giga block 5 u 1 - Jednorog",
+    "optimized_name": "Giga block 5 u 1 Jednorog",
+    "changed": "DA"
+  },
+  {
+    "id": 133098,
+    "sku": "AS27560",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1-Stitch",
+    "optimized_name": "Set za crtanje 5 u 1 Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133381,
+    "sku": "AS27591",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Frozen",
+    "optimized_name": "Set za crtanje 5 u 1 Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 133382,
+    "sku": "AS27607",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Minnie",
+    "optimized_name": "Set za crtanje 5 u 1 Minnie",
+    "changed": "DA"
+  },
+  {
+    "id": 133383,
+    "sku": "AS27621",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje 5 u 1 - Spiderman",
+    "optimized_name": "Set za crtanje 5 u 1 Spider-Man",
+    "changed": "DA"
+  },
+  {
+    "id": 133118,
+    "sku": "AS30657",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Disney Frozen",
+    "optimized_name": "Magična tabla Piši briši Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 133119,
+    "sku": "AS30664",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Minnie Mouse",
+    "optimized_name": "Magična tabla Piši briši Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133143,
+    "sku": "AS30671",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Peppa prase",
+    "optimized_name": "Magična tabla Piši briši Peppa prase",
+    "changed": "DA"
+  },
+  {
+    "id": 133120,
+    "sku": "AS30688",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Sonic the Hedgehog",
+    "optimized_name": "Magična tabla Piši briši Sonic the Hedgehog",
+    "changed": "DA"
+  },
+  {
+    "id": 133142,
+    "sku": "AS30718",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Gabby's Dollhouse",
+    "optimized_name": "Magična tabla Piši briši Gabby's Dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133144,
+    "sku": "AS30725",
+    "category": "Kreativni setovi",
+    "current_name": "Magična tabla “Piši briši”- Stitch",
+    "optimized_name": "Magična tabla Piši briši Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133510,
+    "sku": "AS43751",
+    "category": "Kreativni setovi",
+    "current_name": "Blokčići za crtanje- krofna/jednorog/anime",
+    "optimized_name": "Blokčići za crtanje krofna/jednorog/anime",
+    "changed": "DA"
+  },
+  {
+    "id": 132306,
+    "sku": "AS62066",
+    "category": "IGRAČKE",
+    "current_name": "ART SET FROZEN",
+    "optimized_name": "Art set frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 132736,
+    "sku": "AS62097",
+    "category": "Kreativni setovi",
+    "current_name": "Set-za-crtanje-Cars",
+    "optimized_name": "Set za crtanje Disney Cars",
+    "changed": "DA"
+  },
+  {
+    "id": 133145,
+    "sku": "AS62233",
+    "category": "Kreativni setovi",
+    "current_name": "Set za crtanje Frozen",
+    "optimized_name": "Set za crtanje Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 133039,
+    "sku": "AS62295",
+    "category": "Kreativni setovi",
+    "current_name": "Torbica set za crtanje-Dinosaurusi",
+    "optimized_name": "Torbica set za crtanje Dinosaurusi",
+    "changed": "DA"
+  },
+  {
+    "id": 132805,
+    "sku": "AS80015",
+    "category": "Kreativni setovi",
+    "current_name": "Torbica set za crtanje-Frozen",
+    "optimized_name": "Torbica set za crtanje Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 132806,
+    "sku": "AS80022",
+    "category": "Kreativni setovi",
+    "current_name": "Torbica set za crtanje-Pepa prase",
+    "optimized_name": "Torbica set za crtanje Pepa Prase",
+    "changed": "DA"
+  },
+  {
+    "id": 133508,
+    "sku": "AS80060",
+    "category": "Kreativni setovi",
+    "current_name": "Frozen set za crtanje i bojenje u torbici",
+    "optimized_name": "Disney Frozen set za crtanje i bojenje u torbici",
+    "changed": "DA"
+  },
+  {
+    "id": 133509,
+    "sku": "AS80077",
+    "category": "Kreativni setovi",
+    "current_name": "Spiderman set za crtanje i bojenje u torbici",
+    "optimized_name": "Spider-Man set za crtanje i bojenje u torbici",
+    "changed": "DA"
+  },
+  {
+    "id": 133116,
+    "sku": "AS81012",
+    "category": "Kreativni setovi",
+    "current_name": "Rančić set za crtanje - Minnie Mouse",
+    "optimized_name": "Rančić set za crtanje Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133117,
+    "sku": "AS81029",
+    "category": "Kreativni setovi",
+    "current_name": "Rančić set za crtanje - Frozen",
+    "optimized_name": "Rančić set za crtanje Disney Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 133121,
+    "sku": "AS81036",
+    "category": "Kreativni setovi",
+    "current_name": "Rančić set za crtanje - Spidey",
+    "optimized_name": "Rančić set za crtanje Spidey",
+    "changed": "DA"
+  },
+  {
+    "id": 132882,
+    "sku": "AS90021",
+    "category": "Kreativni setovi",
+    "current_name": "Bojanka-Dinosaurus/Kamioni",
+    "optimized_name": "Bojanka Dinosaurus/Kamioni",
+    "changed": "DA"
+  },
+  {
+    "id": 132954,
+    "sku": "B101",
+    "category": "IGRAČKE",
+    "current_name": "TROTINET ZELENI",
+    "optimized_name": "Dečiji trotinet zeleni",
+    "changed": "DA"
+  },
+  {
+    "id": 132327,
+    "sku": "B9491",
+    "category": "IGRAČKE",
+    "current_name": "BEYBLADE DUAL",
+    "optimized_name": "Beyblade dual",
+    "changed": "DA"
+  },
+  {
+    "id": 132326,
+    "sku": "B9500",
+    "category": "IGRAČKE",
+    "current_name": "BEYBLADE BLISTER PACK",
+    "optimized_name": "Beyblade blister pack",
+    "changed": "DA"
+  },
+  {
+    "id": 132802,
+    "sku": "BB06806",
+    "category": "Plišane igračke",
+    "current_name": "Praznični BumBumz - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Praznični 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132365,
+    "sku": "BB09180",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz partimanijaci - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Partimanijaci 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132364,
+    "sku": "BB17352",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz filmadžije - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Filmadžije 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132670,
+    "sku": "BB23332",
+    "category": "Plišane igračke",
+    "current_name": "Magični BumBumz - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Magični 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132871,
+    "sku": "BB34700",
+    "category": "Plišane igračke",
+    "current_name": "Retro BumBumz - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Retro 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132368,
+    "sku": "BB72320",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz vodenjaci - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Vodenjaci 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132369,
+    "sku": "BB72634",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz zabavnjaci - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Zabavnjaci 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132370,
+    "sku": "BB72702",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz zalogajčići - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Zalogajčići 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132367,
+    "sku": "BB72948",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz vesnici proleća - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Vesnici proleća 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132872,
+    "sku": "BB75478",
+    "category": "Plišane igračke",
+    "current_name": "Retro BumBumz - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Retro 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132371,
+    "sku": "BB76390",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz vodenjaci - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Vodenjaci 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132967,
+    "sku": "BB78134",
+    "category": "Plišane igračke",
+    "current_name": "Tropski BumBumz - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Tropski 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132372,
+    "sku": "BB78998",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz zabavnjaci - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Zabavnjaci 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132373,
+    "sku": "BB79810",
+    "category": "Plišane igračke",
+    "current_name": "Bum Bumz zalogajčići - 20cm",
+    "optimized_name": "Plišana igračka BumBumz Bum Bumz zalogajčići 20cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132366,
+    "sku": "BB94888",
+    "category": "Plišane igračke",
+    "current_name": "BumBumz ukućani - 11cm",
+    "optimized_name": "Plišana igračka BumBumz Ukućani 11cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133055,
+    "sku": "BI98568",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Ljubičasta kuca",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Ljubičasta kuca 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133056,
+    "sku": "BI98575",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Šareni jednorog",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Šareni jednorog 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133060,
+    "sku": "BI98629",
+    "category": "Plišane igračke",
+    "current_name": "Little Biggies 22cm - Beli jednorog",
+    "optimized_name": "Plišana igračka na naduvavanje Little Biggies Beli jednorog 22cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133058,
+    "sku": "BI98643",
+    "category": "Plišane igračke",
+    "current_name": "Little Biggies 22cm - Roze jednorog",
+    "optimized_name": "Plišana igračka na naduvavanje Little Biggies Roze jednorog 22cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133059,
+    "sku": "BI98650",
+    "category": "Plišane igračke",
+    "current_name": "Little Biggies 22cm - Zeka",
+    "optimized_name": "Plišana igračka na naduvavanje Little Biggies Zeka 22cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133057,
+    "sku": "BI98667",
+    "category": "Plišane igračke",
+    "current_name": "Little Biggies 22cm - Ribica",
+    "optimized_name": "Plišana igračka na naduvavanje Little Biggies Ribica 22cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132350,
+    "sku": "BI98803",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Kuca",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Kuca 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132351,
+    "sku": "BI98810",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Zeka",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Zeka 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132299,
+    "sku": "BI98827",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Jednorog",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Jednorog 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132352,
+    "sku": "BI98834",
+    "category": "Plišane igračke",
+    "current_name": "Biggies 45cm - Zmaj",
+    "optimized_name": "Plišana igračka na naduvavanje Biggies Zmaj 45cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132323,
+    "sku": "BS10676",
+    "category": "IGRAČKE",
+    "current_name": "BASIC SCIENCE ELEKTRICNA ZUJALICA-ZVONO",
+    "optimized_name": "Basic science elektricna zujalica-zvono",
+    "changed": "DA"
+  },
+  {
+    "id": 132324,
+    "sku": "BS10690",
+    "category": "IGRAČKE",
+    "current_name": "BASIC SCIENCE KOREN",
+    "optimized_name": "Basic science koren",
+    "changed": "DA"
+  },
+  {
+    "id": 132329,
+    "sku": "BZ55321",
+    "category": "IGRAČKE",
+    "current_name": "BIZU 1:1 FOIL",
+    "optimized_name": "Bizu 1:1 foil",
+    "changed": "DA"
+  },
+  {
+    "id": 132731,
+    "sku": "C2124",
+    "category": "IGRAČKE",
+    "current_name": "POGODI KO DRUSTVENA IGRA",
+    "optimized_name": "Pogodi ko drustvena igra",
+    "changed": "DA"
+  },
+  {
+    "id": 132376,
+    "sku": "CF47434",
+    "category": "Kreativni setovi",
+    "current_name": "CHILL FACTOR SLUSHY MAKER",
+    "optimized_name": "Chill factor slushy maker",
+    "changed": "DA"
+  },
+  {
+    "id": 132377,
+    "sku": "CL50335",
+    "category": "Interaktivne igračke",
+    "current_name": "CLEMENTONI INTERAKTIVNI JEDNOROG",
+    "optimized_name": "Clementoni interaktivni jednorog",
+    "changed": "DA"
+  },
+  {
+    "id": 133564,
+    "sku": "DB18548",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer figura",
+    "optimized_name": "Akciona figura Demon Slayer",
+    "changed": "DA"
+  },
+  {
+    "id": 133399,
+    "sku": "DB24853",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer Kyojiro Rengoku figura 12cm",
+    "optimized_name": "Akciona figura Demon Slayer Kyojiro Rengoku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133401,
+    "sku": "DB24860",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer Utengen Uzui figura 12cm",
+    "optimized_name": "Akciona figura Demon Slayer Utengen Uzui 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133400,
+    "sku": "DB24877",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer Nezuko Kamado figura 12cm",
+    "optimized_name": "Akciona figura Demon Slayer Nezuko Kamado 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133393,
+    "sku": "DB24884",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Son Goku figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Son Goku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133395,
+    "sku": "DB24891",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Vegeta figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Vegeta 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133403,
+    "sku": "DB24907",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Son Goku figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Son Goku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133397,
+    "sku": "DB27076",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer Akaza figura 12cm",
+    "optimized_name": "Akciona figura Demon Slayer Akaza 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133398,
+    "sku": "DB27083",
+    "category": "Igračke figure",
+    "current_name": "Demon Slayer Giyu figura 12cm",
+    "optimized_name": "Akciona figura Demon Slayer Giyu 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133566,
+    "sku": "DB36627",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Super Saiyan Goku figura 30cm",
+    "optimized_name": "Akciona figura Dragon Ball Super Saiyan Goku 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133565,
+    "sku": "DB36641",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Goku Black figura 30cm",
+    "optimized_name": "Akciona figura Dragon Ball Goku Black 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133567,
+    "sku": "DB36672",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Goku figura 30 cm",
+    "optimized_name": "Akciona figura Dragon Ball Goku 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133199,
+    "sku": "DB59943",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Ultrainstinct Goku figura 17cm",
+    "optimized_name": "Akciona figura Dragon Ball Ultrainstinct Goku 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133389,
+    "sku": "DB62714",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Goku figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Goku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133396,
+    "sku": "DB62721",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Vegeta figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Vegeta 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133386,
+    "sku": "DB62738",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Broly figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Broly 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133390,
+    "sku": "DB62752",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Jiren figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Jiren 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133392,
+    "sku": "DB62769",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Son Goku figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Son Goku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133387,
+    "sku": "DB62776",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Gogeta figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Gogeta 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133388,
+    "sku": "DB62783",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Goku SI figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Goku SI 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133394,
+    "sku": "DB62790",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Trunks figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Trunks 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133391,
+    "sku": "DB62806",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball EVOLVE BEERUS figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball EVOLVE BEERUS 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133385,
+    "sku": "DB62813",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Blue Vegito figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Blue Vegito 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133384,
+    "sku": "DB62820",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Son Goku figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Son Goku 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133194,
+    "sku": "DB67320",
+    "category": "IGRAČKE",
+    "current_name": "DB Blue Vegeta figura 30 cm",
+    "optimized_name": "Akciona figura DB Blue Vegeta 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133205,
+    "sku": "DB67399",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Vegeta figura 30 cm",
+    "optimized_name": "Akciona figura Dragon Ball Vegeta 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133198,
+    "sku": "DB67405",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball GOKU figura 30cm",
+    "optimized_name": "Akciona figura Dragon Ball GOKU 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133203,
+    "sku": "DB67429",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball MAJIN BUU figura 30cm",
+    "optimized_name": "Akciona figura Dragon Ball MAJIN BUU 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133193,
+    "sku": "DB67467",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Gohan figura 30 cm",
+    "optimized_name": "Akciona figura Dragon Ball Gohan 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133197,
+    "sku": "DB67498",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Goku figura 30 cm",
+    "optimized_name": "Akciona figura Dragon Ball Goku 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133196,
+    "sku": "DB68938",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Freeza figura 17cm",
+    "optimized_name": "Akciona figura Dragon Ball Freeza 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133207,
+    "sku": "DB7200",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Goku Super Hero figura 17cm",
+    "optimized_name": "Akciona figura Dragon Ball Goku Super Hero 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133208,
+    "sku": "DB7231",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Vegeta Super Hero figura 17cm",
+    "optimized_name": "Akciona figura Dragon Ball Vegeta Super Hero 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133206,
+    "sku": "DB7255",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball GOHAN SUPER HERO figura 17 cm",
+    "optimized_name": "Akciona figura Dragon Ball GOHAN SUPER HERO 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133202,
+    "sku": "DB7293",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball MAJIN BUU AKU figura 17 cm",
+    "optimized_name": "Akciona figura Dragon Ball MAJIN BUU AKU 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133204,
+    "sku": "DB7316",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Majin Vegeta 17cm",
+    "optimized_name": "Akciona figura Dragon Ball Majin Vegeta 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133200,
+    "sku": "DB7354",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball KID GOKU DAIMA figura 17 cm",
+    "optimized_name": "Akciona figura Dragon Ball KID GOKU DAIMA 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133201,
+    "sku": "DB7361",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball KID VEGETA DAIMA figura 17 cm",
+    "optimized_name": "Akciona figura Dragon Ball KID VEGETA DAIMA 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133195,
+    "sku": "DB7378",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball DS DAIMA figura 17 cm",
+    "optimized_name": "Akciona figura Dragon Ball DS DAIMA 17cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133402,
+    "sku": "DB76063",
+    "category": "Igračke figure",
+    "current_name": "Dragon Ball Evolve Rosegokublack figura 12cm",
+    "optimized_name": "Akciona figura Dragon Ball Evolve Rosegokublack 12cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132975,
+    "sku": "DR01101",
+    "category": "Igračke figure",
+    "current_name": "UPISANKO 1:3",
+    "optimized_name": "Upisanko 1:3",
+    "changed": "DA"
+  },
+  {
+    "id": 132448,
+    "sku": "DS06191",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Duvalica 1L",
+    "optimized_name": "Duvalica 1l",
+    "changed": "DA"
+  },
+  {
+    "id": 133210,
+    "sku": "DU07391",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Stitch - duvalice",
+    "optimized_name": "Lutka Stitch duvalice",
+    "changed": "DA"
+  },
+  {
+    "id": 132691,
+    "sku": "DU10021",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Mickey Mouse duvalica",
+    "optimized_name": "Lutka Mickey Mouse duvalica",
+    "changed": "DA"
+  },
+  {
+    "id": 133502,
+    "sku": "DU10023",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Pepa prase duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka Pepa prase duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 133501,
+    "sku": "DU10103",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Party duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka Party duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 133503,
+    "sku": "DU10104",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Životinjice duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka Životinjice duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 133500,
+    "sku": "DU10105",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Morske životinjice duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka Morske životinjice duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 133498,
+    "sku": "DU10106",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Jednorog duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka Jednorog duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 133499,
+    "sku": "DU10107",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "K-POP duvalice 60 ml 36pcs",
+    "optimized_name": "Lutka KPOP duvalice 60 ml 36pcs",
+    "changed": "DA"
+  },
+  {
+    "id": 132942,
+    "sku": "DU13005",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Spiderman duvalica",
+    "optimized_name": "Lutka Spiderman duvalica",
+    "changed": "DA"
+  },
+  {
+    "id": 132466,
+    "sku": "DU23005",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Frozen duvalica",
+    "optimized_name": "Lutka Frozen duvalica",
+    "changed": "DA"
+  },
+  {
+    "id": 132698,
+    "sku": "DU38008",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Minnie duvalica",
+    "optimized_name": "Lutka Minnie duvalica",
+    "changed": "DA"
+  },
+  {
+    "id": 132446,
+    "sku": "DU38009",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Multi Disney duvalica",
+    "optimized_name": "Lutka Multi Disney duvalica",
+    "changed": "DA"
+  },
+  {
+    "id": 132803,
+    "sku": "DU48000",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Disney princeze duvalice",
+    "optimized_name": "Lutka Disney princeze duvalice",
+    "changed": "DA"
+  },
+  {
+    "id": 132944,
+    "sku": "DU71008",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "SpongeBob Bubbles 60ml",
+    "optimized_name": "Lutka SpongeBob Bubbles 60ml",
+    "changed": "DA"
+  },
+  {
+    "id": 132753,
+    "sku": "DU93004",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "Patrolne šape-duvalice",
+    "optimized_name": "Lutka Patrolne šapeduvalice",
+    "changed": "DA"
+  },
+  {
+    "id": 132447,
+    "sku": "E0406",
+    "category": "Drvene igračke",
+    "current_name": "Drvena igracka-Dupla dugina slagalica",
+    "optimized_name": "Drvena igracka Dupla dugina slagalica",
+    "changed": "DA"
+  },
+  {
+    "id": 132328,
+    "sku": "EG00432",
+    "category": "IGRAČKE",
+    "current_name": "BISON",
+    "optimized_name": "Bison",
+    "changed": "DA"
+  },
+  {
+    "id": 132892,
+    "sku": "EG01002",
+    "category": "IGRAČKE",
+    "current_name": "SUPER DISC 8",
+    "optimized_name": "Super disc 8",
+    "changed": "DA"
+  },
+  {
+    "id": 132660,
+    "sku": "EG01125",
+    "category": "IGRAČKE",
+    "current_name": "MARK 22 HANGER",
+    "optimized_name": "Mark 22 hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 132472,
+    "sku": "EG01361",
+    "category": "IGRAČKE",
+    "current_name": "GUMMY",
+    "optimized_name": "Gummy",
+    "changed": "DA"
+  },
+  {
+    "id": 132509,
+    "sku": "EG02641",
+    "category": "IGRAČKE",
+    "current_name": "JEFFERSON",
+    "optimized_name": "Jefferson",
+    "changed": "DA"
+  },
+  {
+    "id": 132665,
+    "sku": "EG02696",
+    "category": "IGRAČKE",
+    "current_name": "MONTECARLO PRESTIGE",
+    "optimized_name": "Montecarlo prestige",
+    "changed": "DA"
+  },
+  {
+    "id": 132881,
+    "sku": "EG02924",
+    "category": "IGRAČKE",
+    "current_name": "SANTA FE",
+    "optimized_name": "Santa fe",
+    "changed": "DA"
+  },
+  {
+    "id": 132408,
+    "sku": "EG02955",
+    "category": "Oružje",
+    "current_name": "Dodge city-3D postavka sa metama i pištoljem",
+    "optimized_name": "Dečija igračka Dodge city-3D postavka sa metama i pištoljem",
+    "changed": "DA"
+  },
+  {
+    "id": 132378,
+    "sku": "EG03068",
+    "category": "IGRAČKE",
+    "current_name": "COBRA 125 DB.",
+    "optimized_name": "Cobra 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132885,
+    "sku": "EG03075",
+    "category": "IGRAČKE",
+    "current_name": "SMITH 38 HANGER",
+    "optimized_name": "Smith 38 hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 132375,
+    "sku": "EG03105",
+    "category": "IGRAČKE",
+    "current_name": "CARSON HANGER",
+    "optimized_name": "Carson hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 132391,
+    "sku": "EG03112",
+    "category": "IGRAČKE",
+    "current_name": "DAKOTA ANTIK 125 DB.",
+    "optimized_name": "Dakota antik 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132462,
+    "sku": "EG03259",
+    "category": "IGRAČKE",
+    "current_name": "FRONTIER ANTIK HANGER",
+    "optimized_name": "Frontier antik hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 132455,
+    "sku": "EG03280",
+    "category": "IGRAČKE",
+    "current_name": "EAGLE 125 DB.",
+    "optimized_name": "Eagle 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132886,
+    "sku": "EG03297",
+    "category": "IGRAČKE",
+    "current_name": "SNAKE HANGER",
+    "optimized_name": "Snake hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 132721,
+    "sku": "EG03310",
+    "category": "IGRAČKE",
+    "current_name": "PARABELLUM 125 DB.",
+    "optimized_name": "Parabellum 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132608,
+    "sku": "EG03433",
+    "category": "IGRAČKE",
+    "current_name": "LARAMY 125 DB.",
+    "optimized_name": "Laramy 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132460,
+    "sku": "EG03488",
+    "category": "IGRAČKE",
+    "current_name": "F.B.I. FEDERAL",
+    "optimized_name": "F.b.i. federal",
+    "changed": "DA"
+  },
+  {
+    "id": 132507,
+    "sku": "EG03624",
+    "category": "IGRAČKE",
+    "current_name": "JACKSON ANTIK HANGER",
+    "optimized_name": "Jackson antik hanger",
+    "changed": "DA"
+  },
+  {
+    "id": 133010,
+    "sku": "EG03631",
+    "category": "IGRAČKE",
+    "current_name": "WICHITA ANTIK 125 DB.",
+    "optimized_name": "Wichita antik 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132458,
+    "sku": "EG03648",
+    "category": "IGRAČKE",
+    "current_name": "ENFIELD ANTIK 125 DB.",
+    "optimized_name": "Enfield antik 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132661,
+    "sku": "EG03747",
+    "category": "IGRAČKE",
+    "current_name": "MATIC 45 SPECIAL 125 DB.",
+    "optimized_name": "Matic 45 special 125 db.",
+    "changed": "DA"
+  },
+  {
+    "id": 132508,
+    "sku": "EG03808",
+    "category": "IGRAČKE",
+    "current_name": "JEFF WATSON",
+    "optimized_name": "Jeff watson",
+    "changed": "DA"
+  },
+  {
+    "id": 132976,
+    "sku": "EG04317",
+    "category": "IGRAČKE",
+    "current_name": "UZIMATIC 125 RB.",
+    "optimized_name": "Uzimatic 125 rb.",
+    "changed": "DA"
+  },
+  {
+    "id": 132457,
+    "sku": "EG05185",
+    "category": "IGRAČKE",
+    "current_name": "EDISON CAL.12",
+    "optimized_name": "Edison cal.12",
+    "changed": "DA"
+  },
+  {
+    "id": 132399,
+    "sku": "EG06038",
+    "category": "IGRAČKE",
+    "current_name": "DEVON RIFLE-DOUBLE ACTION",
+    "optimized_name": "Devon rifle-double action",
+    "changed": "DA"
+  },
+  {
+    "id": 132456,
+    "sku": "EG06915",
+    "category": "IGRAČKE",
+    "current_name": "EAGLE MATIC",
+    "optimized_name": "Eagle matic",
+    "changed": "DA"
+  },
+  {
+    "id": 132614,
+    "sku": "EG06922",
+    "category": "IGRAČKE",
+    "current_name": "LEOPARD",
+    "optimized_name": "Leopard",
+    "changed": "DA"
+  },
+  {
+    "id": 132662,
+    "sku": "EM1081",
+    "category": "Igračke figure",
+    "current_name": "MINI CVETNE PRINCEZE",
+    "optimized_name": "Mini cvetne princeze",
+    "changed": "DA"
+  },
+  {
+    "id": 132948,
+    "sku": "ET10059",
+    "category": "Društvene igre",
+    "current_name": "TIK TAK",
+    "optimized_name": "Tik tak",
+    "changed": "DA"
+  },
+  {
+    "id": 132463,
+    "sku": "FF01033",
+    "category": "Maske, kostimi i rođendanski rekviziti",
+    "current_name": "FYR FLYZ VRTESKA",
+    "optimized_name": "Fyr flyz vrteska",
+    "changed": "DA"
+  },
+  {
+    "id": 132666,
+    "sku": "FTMG13063",
+    "category": "Muzičke igračke",
+    "current_name": "MUZICKA LOPTA",
+    "optimized_name": "Muzicka lopta",
+    "changed": "DA"
+  },
+  {
+    "id": 133192,
+    "sku": "FU11048",
+    "category": "Lutke",
+    "current_name": "Dreameez vodootporna i svetleća sirena",
+    "optimized_name": "Lutka Dreameez vodootporna i svetleća sirena",
+    "changed": "DA"
+  },
+  {
+    "id": 133571,
+    "sku": "FU11482",
+    "category": "Lutke",
+    "current_name": "Kawaii Girls - glava za friziranje sa dodacima",
+    "optimized_name": "Glava za friziranje i šminkanje sa dodacima Kawaii Girls",
+    "changed": "DA"
+  },
+  {
+    "id": 133570,
+    "sku": "FU11499",
+    "category": "Lutke",
+    "current_name": "Kawaii Girls - Mini lutkice s autom",
+    "optimized_name": "Kawaii Girls Mini lutkice s autom",
+    "changed": "DA"
+  },
+  {
+    "id": 132435,
+    "sku": "FU50092",
+    "category": "Lutke",
+    "current_name": "Dreameez jednorog styling set",
+    "optimized_name": "Lutka Dreameez jednorog styling set",
+    "changed": "DA"
+  },
+  {
+    "id": 132434,
+    "sku": "FU50108",
+    "category": "Lutke",
+    "current_name": "Dreameez jednorog",
+    "optimized_name": "Lutka Dreameez jednorog",
+    "changed": "DA"
+  },
+  {
+    "id": 132433,
+    "sku": "FU50115",
+    "category": "Lutke",
+    "current_name": "Dreameez jednorog - 3 komada u pakovanju",
+    "optimized_name": "Lutka Dreameez jednorog 3 komada u pakovanju",
+    "changed": "DA"
+  },
+  {
+    "id": 132501,
+    "sku": "GN02317",
+    "category": "Oružje",
+    "current_name": "Kapisle 8",
+    "optimized_name": "Kapisle za dečiji pištolj (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132811,
+    "sku": "GN02416",
+    "category": "Oružje",
+    "current_name": "Puška Uzi 12",
+    "optimized_name": "Dečija igračka Puška Uzi na kapisle (12 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132793,
+    "sku": "GN03303",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski revolver 8 - 1",
+    "optimized_name": "Dečija igračka policijski revolver na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132794,
+    "sku": "GN03869",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski revolver 12",
+    "optimized_name": "Dečija igračka policijski revolver na kapisle (12 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132791,
+    "sku": "GN04508",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski pištolj 8-1",
+    "optimized_name": "Dečija igračka policijski pištolj na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132790,
+    "sku": "GN07363",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski revolver 8",
+    "optimized_name": "Dečija igračka policijski revolver na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 133018,
+    "sku": "GN08001",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojski revolver Desperado 8",
+    "optimized_name": "Dečija igračka kaubojski revolver Desperado na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132502,
+    "sku": "GN08062",
+    "category": "Oružje",
+    "current_name": "Igračka za decu-kaubojski pištolj",
+    "optimized_name": "Dečija igračka kaubojski pištolj",
+    "changed": "DA"
+  },
+  {
+    "id": 133019,
+    "sku": "GN08803",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojski revolver 8",
+    "optimized_name": "Dečija igračka kaubojski revolver na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 133014,
+    "sku": "GN09304",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojska puška 8",
+    "optimized_name": "Dečija igračka kaubojska puška na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 133114,
+    "sku": "GN10400",
+    "category": "Oružje",
+    "current_name": "Kaubojska puška",
+    "optimized_name": "Dečija igračka Kaubojska puška",
+    "changed": "DA"
+  },
+  {
+    "id": 133569,
+    "sku": "GN10403",
+    "category": "Oružje",
+    "current_name": "Kaubojska puška",
+    "optimized_name": "Dečija igračka Kaubojska puška",
+    "changed": "DA"
+  },
+  {
+    "id": 133015,
+    "sku": "GN10409",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojska puška sniper 8 -1",
+    "optimized_name": "Dečija igračka kaubojska puška sniper na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132788,
+    "sku": "GN10669",
+    "category": "Oružje",
+    "current_name": "Policijska puška sa zvukom",
+    "optimized_name": "Dečija igračka Policijska puška sa zvukom",
+    "changed": "DA"
+  },
+  {
+    "id": 133013,
+    "sku": "GN10806",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojska puška sa zvukom",
+    "optimized_name": "Dečija igračka kaubojska puška sa zvukom",
+    "changed": "DA"
+  },
+  {
+    "id": 132499,
+    "sku": "GN11109",
+    "category": "Oružje",
+    "current_name": "Lovačka puška-igračka za decu",
+    "optimized_name": "Dečija igračka Lovačka puška",
+    "changed": "DA"
+  },
+  {
+    "id": 132808,
+    "sku": "GN11861",
+    "category": "Oružje",
+    "current_name": "Igracka za decu moderna puška M-16",
+    "optimized_name": "Dečija igračka moderna puška M-16",
+    "changed": "DA"
+  },
+  {
+    "id": 133016,
+    "sku": "GN12107",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojski revolver Šerif 12",
+    "optimized_name": "Dečija igračka kaubojski revolver Šerif na kapisle (12 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 133017,
+    "sku": "GN12206",
+    "category": "Oružje",
+    "current_name": "Igračka za decu pištolj-Western revolver ht12",
+    "optimized_name": "Dečija igračka pištolj-Western revolver ht12",
+    "changed": "DA"
+  },
+  {
+    "id": 132795,
+    "sku": "GN12561",
+    "category": "Oružje",
+    "current_name": "Igracka za decu Komando Pištolj 8 set",
+    "optimized_name": "Dečija igračka Komando Pištolj set na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132792,
+    "sku": "GN12565",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski pištolj 8",
+    "optimized_name": "Dečija igračka policijski pištolj na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132496,
+    "sku": "GN13264",
+    "category": "Oružje",
+    "current_name": "Igračka za decu-gangesterska puška",
+    "optimized_name": "Dečija igračka gangesterska puška",
+    "changed": "DA"
+  },
+  {
+    "id": 132810,
+    "sku": "GN13363",
+    "category": "Oružje",
+    "current_name": "Igracka za decu komando puška M-133",
+    "optimized_name": "Dečija igračka komando puška M-133",
+    "changed": "DA"
+  },
+  {
+    "id": 132809,
+    "sku": "GN13769",
+    "category": "Oružje",
+    "current_name": "Igracka za decu moderna puška Kalašnjikov",
+    "optimized_name": "Dečija igračka moderna puška Kalašnjikov",
+    "changed": "DA"
+  },
+  {
+    "id": 133020,
+    "sku": "GN14902",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojski set 12",
+    "optimized_name": "Dečija igračka kaubojski set na kapisle (12 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 133012,
+    "sku": "GN19317",
+    "category": "Oružje",
+    "current_name": "Western puška Winc 8",
+    "optimized_name": "Dečija igračka Western puška Winc na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132580,
+    "sku": "GN20101",
+    "category": "Oružje",
+    "current_name": "Igracaka za decu kaubojski set 8",
+    "optimized_name": "Dečija igračka Igracaka za decu kaubojski set na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132500,
+    "sku": "GN21206",
+    "category": "Oružje",
+    "current_name": "Kapisle 12",
+    "optimized_name": "Kapisle za dečiji pištolj (12 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132498,
+    "sku": "GN23409",
+    "category": "Oružje",
+    "current_name": "Igračka za decu-2 revolvera",
+    "optimized_name": "Dečija igračka 2 revolvera",
+    "changed": "DA"
+  },
+  {
+    "id": 132789,
+    "sku": "GN32401",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijske lisice",
+    "optimized_name": "Dečija igračka policijske lisice",
+    "changed": "DA"
+  },
+  {
+    "id": 132758,
+    "sku": "GN34009",
+    "category": "Oružje",
+    "current_name": "Piratski pištolj",
+    "optimized_name": "Dečija igračka Piratski pištolj",
+    "changed": "DA"
+  },
+  {
+    "id": 132760,
+    "sku": "GN39400",
+    "category": "Oružje",
+    "current_name": "Pištolj \" GREAT CARIBBEAN\"",
+    "optimized_name": "Dečija igračka Pištolj \" GREAT CARIBBEAN\"",
+    "changed": "DA"
+  },
+  {
+    "id": 132796,
+    "sku": "GN42561",
+    "category": "Oružje",
+    "current_name": "Igracka za decu policijski set",
+    "optimized_name": "Dečija igračka policijski set",
+    "changed": "DA"
+  },
+  {
+    "id": 132759,
+    "sku": "GN44107",
+    "category": "Oružje",
+    "current_name": "Piratski set",
+    "optimized_name": "Dečija igračka Piratski set",
+    "changed": "DA"
+  },
+  {
+    "id": 132497,
+    "sku": "GN44664",
+    "category": "Oružje",
+    "current_name": "Policijski set-igračka za decu",
+    "optimized_name": "Dečija igračka Policijski set",
+    "changed": "DA"
+  },
+  {
+    "id": 133021,
+    "sku": "GN49805",
+    "category": "Oružje",
+    "current_name": "Igracka za decu kaubojski set 8",
+    "optimized_name": "Dečija igračka kaubojski set na kapisle (8 metaka)",
+    "changed": "DA"
+  },
+  {
+    "id": 132663,
+    "sku": "IM186026",
+    "category": "Igračke figure",
+    "current_name": "MINNIE BLISTER ASST",
+    "optimized_name": "Minnie blister asst",
+    "changed": "DA"
+  },
+  {
+    "id": 133061,
+    "sku": "JO39159",
+    "category": "IGRAČKE",
+    "current_name": "Ljigavci STARO",
+    "optimized_name": "Ljigavci staro",
+    "changed": "DA"
+  },
+  {
+    "id": 132532,
+    "sku": "KH04107",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER K 7 Smart Control",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher K 7 Smart Control",
+    "changed": "DA"
+  },
+  {
+    "id": 132561,
+    "sku": "KH04564",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Washing brush rigid",
+    "optimized_name": "Četka za pranje Kärcher rigid",
+    "changed": "DA"
+  },
+  {
+    "id": 132528,
+    "sku": "KH05166",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER K 3 Power Control Kompresorski čistač",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher K 3 Power Control",
+    "changed": "DA"
+  },
+  {
+    "id": 132515,
+    "sku": "KH06218",
+    "category": "Električni usisivač",
+    "current_name": "KARCHER VC 6 Cordless OF Limited Edition",
+    "optimized_name": "Baterijski usisivač Kärcher VC 6 Cordless Limited Edition",
+    "changed": "DA"
+  },
+  {
+    "id": 132550,
+    "sku": "KH06714",
+    "category": "Električni usisivač",
+    "current_name": "KARCHER VC 2 USISIVAČ",
+    "optimized_name": "Usisivač sa kesom Kärcher VC 2",
+    "changed": "DA"
+  },
+  {
+    "id": 132551,
+    "sku": "KH06738",
+    "category": "Električni usisivač",
+    "current_name": "KARCHER USISIVAČ PRAŠINE VC 3",
+    "optimized_name": "Usisivač sa posudom za prašinu Kärcher VC 3",
+    "changed": "DA"
+  },
+  {
+    "id": 132556,
+    "sku": "KH11760",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Vodeni filter",
+    "optimized_name": "Vodeni filter za usisivač Kärcher DS",
+    "changed": "DA"
+  },
+  {
+    "id": 132546,
+    "sku": "KH12034",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER Penušavo sredstvo za čišćenje RM 615, 1l",
+    "optimized_name": "Kärcher Penušavo sredstvo za čišćenje RM 615, 1l",
+    "changed": "DA"
+  },
+  {
+    "id": 132513,
+    "sku": "KH12102",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER RM 610 1l car shampoo 3in1",
+    "optimized_name": "Kärcher Auto šampon 3 u 1 RM 610 1L",
+    "changed": "DA"
+  },
+  {
+    "id": 132537,
+    "sku": "KH12171",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER Sredstvo za čišćenje drvenih površina 3 u 1 RM 612, 1l",
+    "optimized_name": "Kärcher Sredstvo za čišćenje drvenih površina 3 u 1 RM 612, 1l",
+    "changed": "DA"
+  },
+  {
+    "id": 132544,
+    "sku": "KH12188",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER Sredstvo za čišćenje plastičnih površina 3 u 1 RM 613, 1L",
+    "optimized_name": "Kärcher Sredstvo za čišćenje plastičnih površina 3 u 1 RM 613, 1L",
+    "changed": "DA"
+  },
+  {
+    "id": 132538,
+    "sku": "KH12645",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER Sredstvo za impregnaciju tekstila Care Tex RM 762, 500ml",
+    "optimized_name": "Kärcher Sredstvo za impregnaciju tekstila Care Tex RM 762, 500ml",
+    "changed": "DA"
+  },
+  {
+    "id": 132518,
+    "sku": "KH14013",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Exhaust air filter AD 2St.",
+    "optimized_name": "Izduvni filter za usisivač Kärcher AD",
+    "changed": "DA"
+  },
+  {
+    "id": 132553,
+    "sku": "KH15086",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER SE 5.100",
+    "optimized_name": "Ekstrakcioni usisivač za pranje tepiha Kärcher SE 5.100",
+    "changed": "DA"
+  },
+  {
+    "id": 132521,
+    "sku": "KH18111",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER HEPA 13 Filter",
+    "optimized_name": "HEPA 13 filter za usisivač Kärcher",
+    "changed": "DA"
+  },
+  {
+    "id": 132527,
+    "sku": "KH19520",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER PARNI ČISTAČ SC 1",
+    "optimized_name": "Parni čistač Kärcher SC 1",
+    "changed": "DA"
+  },
+  {
+    "id": 132524,
+    "sku": "KH20712",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Meka četka za pranje WB 60",
+    "optimized_name": "Meka četka za pranje Kärcher WB 60",
+    "changed": "DA"
+  },
+  {
+    "id": 132560,
+    "sku": "KH20736",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Četka za pranje",
+    "optimized_name": "Četka za pranje Kärcher",
+    "changed": "DA"
+  },
+  {
+    "id": 132536,
+    "sku": "KH20941",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER WB 150 power brush",
+    "optimized_name": "Snažna četka za pranje Kärcher WB 150",
+    "changed": "DA"
+  },
+  {
+    "id": 132549,
+    "sku": "KH24198",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER NT 27/1",
+    "optimized_name": "Mokro-suvi usisivač Kärcher NT 27/1",
+    "changed": "DA"
+  },
+  {
+    "id": 132300,
+    "sku": "KH25102",
+    "category": "Električni usisivač",
+    "current_name": "KARCHER T 10/1",
+    "optimized_name": "Usisivač Kärcher T 10/1",
+    "changed": "DA"
+  },
+  {
+    "id": 132516,
+    "sku": "KH29209",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER ravan faltasti filter KFI 7420",
+    "optimized_name": "Ravan faltasti filter za usisivač Kärcher AD / WD",
+    "changed": "DA"
+  },
+  {
+    "id": 132519,
+    "sku": "KH29652",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Filter bag fleece VC 5St.",
+    "optimized_name": "Filter kese od flisa za usisivač Kärcher VC 2 (5 komada)",
+    "changed": "DA"
+  },
+  {
+    "id": 132522,
+    "sku": "KH29676",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Filter HEPA 13 VC",
+    "optimized_name": "HEPA 13 filter za usisivač Kärcher VC 2 / VC 3",
+    "changed": "DA"
+  },
+  {
+    "id": 132523,
+    "sku": "KH29683",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Filter HEPA 13 VC",
+    "optimized_name": "HEPA 13 filter za usisivač Kärcher VC 2 / VC 3",
+    "changed": "DA"
+  },
+  {
+    "id": 132535,
+    "sku": "KH33428",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER T 7 Plus",
+    "optimized_name": "Površinski čistač T-Racer Kärcher T 7 Plus",
+    "changed": "DA"
+  },
+  {
+    "id": 132529,
+    "sku": "KH38542",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER K 7 Compact",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher K 7 Compact",
+    "changed": "DA"
+  },
+  {
+    "id": 132545,
+    "sku": "KH42033",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER RM 503 4x20ml window cleaning agent conc",
+    "optimized_name": "Kärcher Koncentrat za pranje stakla RM 503 4x20ml",
+    "changed": "DA"
+  },
+  {
+    "id": 132525,
+    "sku": "KH44415",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER papirnata filterska kesa, 5 X , NT 27/1",
+    "optimized_name": "Filter kese papirne za usisivač Kärcher NT 27/1 (5 komada)",
+    "changed": "DA"
+  },
+  {
+    "id": 132517,
+    "sku": "KH45083",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER Flis filter vreće, 5 x , NT 22/1",
+    "optimized_name": "Filter kese od flisa za usisivač Kärcher NT 22/1 (5 komada)",
+    "changed": "DA"
+  },
+  {
+    "id": 132563,
+    "sku": "KH45575",
+    "category": "Akumulatorski usisivači",
+    "current_name": "KARCHER WV 2 PLUS N USISIVAČ ZA PROZORE",
+    "optimized_name": "Baterijski usisivač za prozore Kärcher WV 2 PLUS N",
+    "changed": "DA"
+  },
+  {
+    "id": 132539,
+    "sku": "KH47953",
+    "category": "Baštenski alati",
+    "current_name": "KARCHER S 6 Twin Uređaj za metenje",
+    "optimized_name": "Uređaj za ručno metenje Kärcher S 6 Twin",
+    "changed": "DA"
+  },
+  {
+    "id": 132547,
+    "sku": "KH48192",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER NT 30/1 Ap L",
+    "optimized_name": "Mokro-suvi usisivač Kärcher NT 30/1 Ap L",
+    "changed": "DA"
+  },
+  {
+    "id": 132526,
+    "sku": "KH55244",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER PAPIRNATA FILTERSKA KESA, 10 X , T 7/1, T 9/1, T 10/1",
+    "optimized_name": "Filter kese papirne za usisivač Kärcher T 7/1, T 9/1, T 10/1 (10 komada)",
+    "changed": "DA"
+  },
+  {
+    "id": 132540,
+    "sku": "KH59396",
+    "category": "Baštenski alati",
+    "current_name": "KARCHER SP 1 Dirt Potapajuća pumpa",
+    "optimized_name": "Potapajuća pumpa za otpadnu vodu Kärcher SP 1 Dirt",
+    "changed": "DA"
+  },
+  {
+    "id": 132514,
+    "sku": "KH59697",
+    "category": "Tečnost za pranje sudova",
+    "current_name": "KARCHER šampon za automobile RM 619, 5L",
+    "optimized_name": "Kärcher šampon za automobile RM 619, 5L",
+    "changed": "DA"
+  },
+  {
+    "id": 132534,
+    "sku": "KH59812",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER G 145 Q Full Control Gun",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher G 145 Q Full Control Gun",
+    "changed": "DA"
+  },
+  {
+    "id": 132541,
+    "sku": "KH60415",
+    "category": "Baštenski alati",
+    "current_name": "KARCHER SP 3 Dirt Potapajuća pumpa",
+    "optimized_name": "Potapajuća pumpa za otpadnu vodu Kärcher SP 3 Dirt",
+    "changed": "DA"
+  },
+  {
+    "id": 132543,
+    "sku": "KH60439",
+    "category": "Baštenski alati",
+    "current_name": "KARCHER SP 7 Dirt",
+    "optimized_name": "Potapajuća pumpa za otpadnu vodu Kärcher SP 7 Dirt",
+    "changed": "DA"
+  },
+  {
+    "id": 132542,
+    "sku": "KH60446",
+    "category": "Baštenski alati",
+    "current_name": "KARCHER SP 6 Flat Inox Potapajuća pumpa",
+    "optimized_name": "Potapajuća pumpa za otpadnu vodu Kärcher SP 6 Flat Inox",
+    "changed": "DA"
+  },
+  {
+    "id": 132531,
+    "sku": "KH61217",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER K 7 Power Home",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher K 7 Power Home",
+    "changed": "DA"
+  },
+  {
+    "id": 132530,
+    "sku": "KH61224",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER K 7 Power",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher K 7 Power",
+    "changed": "DA"
+  },
+  {
+    "id": 132554,
+    "sku": "KH61841",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER WD 4 S V-20/5/22",
+    "optimized_name": "Mokro-suvi usisivač Kärcher WD 4 S V-20/5/22",
+    "changed": "DA"
+  },
+  {
+    "id": 132555,
+    "sku": "KH62121",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER WD 5 P S V-25/5/22",
+    "optimized_name": "Mokro-suvi usisivač Kärcher WD 5 P S V-25/5/22",
+    "changed": "DA"
+  },
+  {
+    "id": 132533,
+    "sku": "KH62200",
+    "category": "Perači pod pritiskom, kompresori, mešalice, mikseri",
+    "current_name": "KARCHER Puzzi 8/1 C with hand nozzle",
+    "optimized_name": "Perač pod visokim pritiskom Kärcher Puzzi 8/1 C with hand nozzle",
+    "changed": "DA"
+  },
+  {
+    "id": 132557,
+    "sku": "KH62682",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER WB 130 SZ",
+    "optimized_name": "Rotaciona četka za pranje Kärcher WB 130",
+    "changed": "DA"
+  },
+  {
+    "id": 132559,
+    "sku": "KH62699",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER WB 130 car bike SZ",
+    "optimized_name": "Rotaciona četka za pranje Kärcher WB 130 Car & Bike",
+    "changed": "DA"
+  },
+  {
+    "id": 132520,
+    "sku": "KH64999",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER G 180 Q Trigger gun Quick Connect",
+    "optimized_name": "Pištolj visokog pritiska Kärcher G 180 Q",
+    "changed": "DA"
+  },
+  {
+    "id": 132562,
+    "sku": "KH69796",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER WB 120 Car Bike",
+    "optimized_name": "Rotaciona četka za pranje Kärcher WB 120 Car & Bike",
+    "changed": "DA"
+  },
+  {
+    "id": 132552,
+    "sku": "KH77493",
+    "category": "Električni usisivač",
+    "current_name": "KARCHER DS 6 USISIVAČ SA VODENIM FILTEROM",
+    "optimized_name": "Usisivač sa vodenim filterom Kärcher DS 6",
+    "changed": "DA"
+  },
+  {
+    "id": 132548,
+    "sku": "KH87928",
+    "category": "Usisivači i paročistači",
+    "current_name": "KARCHER NT 22/1 Ap L",
+    "optimized_name": "Mokro-suvi usisivač Kärcher NT 22/1 Ap L",
+    "changed": "DA"
+  },
+  {
+    "id": 132558,
+    "sku": "KH94344",
+    "category": "Pribor i oprema za alate",
+    "current_name": "KARCHER EPA filter",
+    "optimized_name": "EPA filter za usisivač Kärcher",
+    "changed": "DA"
+  },
+  {
+    "id": 133557,
+    "sku": "KP10950",
+    "category": "Kreativni setovi",
+    "current_name": "K-POP Demon Hunters – notes A5",
+    "optimized_name": "Lutka KPOP Demon Hunters – notes A5",
+    "changed": "DA"
+  },
+  {
+    "id": 133559,
+    "sku": "KP10998",
+    "category": "Kreativni setovi",
+    "current_name": "K-POP Demon Hunters – školski set u torbici",
+    "optimized_name": "Lutka KPOP Demon Hunters – školski set u torbici",
+    "changed": "DA"
+  },
+  {
+    "id": 133550,
+    "sku": "KP11406",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - Teen Idols lutka sa dodacima",
+    "optimized_name": "KPOP DIVA SQUAD Teen Idols lutka sa dodacima",
+    "changed": "DA"
+  },
+  {
+    "id": 133551,
+    "sku": "KP11574",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - LUTKA 30CM",
+    "optimized_name": "KPOP DIVA SQUAD LUTKA 30CM",
+    "changed": "DA"
+  },
+  {
+    "id": 133554,
+    "sku": "KP11598",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - LUTKA 13CM",
+    "optimized_name": "KPOP DIVA SQUAD LUTKA 13CM",
+    "changed": "DA"
+  },
+  {
+    "id": 133552,
+    "sku": "KP11604",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - LUTKA 45CM - Luna/Tia",
+    "optimized_name": "KPOP DIVA SQUAD LUTKA Luna/Tia 45CM",
+    "changed": "DA"
+  },
+  {
+    "id": 133553,
+    "sku": "KP11659",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - Junior Idols – set 5 lutkica sa dodacima",
+    "optimized_name": "KPOP DIVA SQUAD Junior Idols – set 5 lutkica sa dodacima",
+    "changed": "DA"
+  },
+  {
+    "id": 133555,
+    "sku": "KP11678",
+    "category": "Lutke",
+    "current_name": "K-POP DIVA SQUAD - Mini Idols lutkica iznenađenja sa dodacima",
+    "optimized_name": "KPOP DIVA SQUAD Mini Idols lutkica iznenađenja sa dodacima",
+    "changed": "DA"
+  },
+  {
+    "id": 133556,
+    "sku": "KP22083",
+    "category": "Kreativni setovi",
+    "current_name": "K-POP Demon Hunters – poklon set",
+    "optimized_name": "Lutka KPOP Demon Hunters – poklon set",
+    "changed": "DA"
+  },
+  {
+    "id": 133558,
+    "sku": "KP22519",
+    "category": "Kreativni setovi",
+    "current_name": "K-POP Demon Hunters – plišani notes A5",
+    "optimized_name": "Lutka KPOP Demon Hunters – plišani notes A5",
+    "changed": "DA"
+  },
+  {
+    "id": 132610,
+    "sku": "LE60281",
+    "category": "Kreativni setovi",
+    "current_name": "LEGO CITY FIRE RESCUE HELICOPTER",
+    "optimized_name": "Lego city fire rescue helicopter",
+    "changed": "DA"
+  },
+  {
+    "id": 133081,
+    "sku": "M0480",
+    "category": "Oružje",
+    "current_name": "Puška na baterije sa zvučnim i svetlosnim efektima",
+    "optimized_name": "Dečija igračka Puška na baterije sa zvučnim i svetlosnim efektima",
+    "changed": "DA"
+  },
+  {
+    "id": 133080,
+    "sku": "M1201",
+    "category": "Oružje",
+    "current_name": "Pištolj robot - Transformers",
+    "optimized_name": "Dečija igračka Pištolj robot - Transformers",
+    "changed": "DA"
+  },
+  {
+    "id": 133489,
+    "sku": "M2031",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Avion B/O",
+    "optimized_name": "Avion na baterije",
+    "changed": "DA"
+  },
+  {
+    "id": 133082,
+    "sku": "M4784",
+    "category": "Oružje",
+    "current_name": "Pištolj na baterije sa zvučnim i svetlosnim efektima",
+    "optimized_name": "Dečija igračka Pištolj na baterije sa zvučnim i svetlosnim efektima",
+    "changed": "DA"
+  },
+  {
+    "id": 133490,
+    "sku": "M8489",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Avion B/O veliki",
+    "optimized_name": "Avion na baterije veliki",
+    "changed": "DA"
+  },
+  {
+    "id": 132735,
+    "sku": "MI01387",
+    "category": "Kreativni setovi",
+    "current_name": "POP IT SQUEEZE BUBBLE SQUARE",
+    "optimized_name": "Pop it squeeze bubble square",
+    "changed": "DA"
+  },
+  {
+    "id": 132733,
+    "sku": "MI01394",
+    "category": "Kreativni setovi",
+    "current_name": "POP IT SQUEEZE BUBBLE CIRCLE",
+    "optimized_name": "Pop it squeeze bubble circle",
+    "changed": "DA"
+  },
+  {
+    "id": 132734,
+    "sku": "MI01400",
+    "category": "Kreativni setovi",
+    "current_name": "POP IT SQUEEZE BUBBLE OCTAGON",
+    "optimized_name": "Pop it squeeze bubble octagon",
+    "changed": "DA"
+  },
+  {
+    "id": 132565,
+    "sku": "MS006D19",
+    "category": "Guralice i hodalice",
+    "current_name": "KIDS TROTINET MAXI SARENI D19",
+    "optimized_name": "Kids trotinet maxi sareni d19",
+    "changed": "DA"
+  },
+  {
+    "id": 133333,
+    "sku": "MS02152",
+    "category": "Oružje",
+    "current_name": "Pištolj sa mekanim strelicama",
+    "optimized_name": "Dečija igračka Pištolj sa mekanim strelicama",
+    "changed": "DA"
+  },
+  {
+    "id": 133521,
+    "sku": "MS04122",
+    "category": "Društvene igre",
+    "current_name": "Puzzle dino domine - 28 delova",
+    "optimized_name": "Puzzle dino domine 28 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133544,
+    "sku": "MS05031",
+    "category": "Društvene igre",
+    "current_name": "Puzzle domaće životinje - 6 delova",
+    "optimized_name": "Puzzle domaće životinje 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133531,
+    "sku": "MS05184",
+    "category": "Društvene igre",
+    "current_name": "Puzzle srećna farma - 48 delova",
+    "optimized_name": "Puzzle srećna farma 48 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133545,
+    "sku": "MS05996",
+    "category": "Društvene igre",
+    "current_name": "Puzzle mapa sveta - 180 delova",
+    "optimized_name": "Puzzle mapa sveta 180 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133522,
+    "sku": "MS07488",
+    "category": "Društvene igre",
+    "current_name": "Puzzle divlje životinje - 60 delova",
+    "optimized_name": "Puzzle divlje životinje 60 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133535,
+    "sku": "MS12563",
+    "category": "Društvene igre",
+    "current_name": "Puzzle svetlucave - princeza - 100 delova",
+    "optimized_name": "Puzzle svetlucave princeza 100 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133534,
+    "sku": "MS12578",
+    "category": "Društvene igre",
+    "current_name": "Puzzle svetlucave - plava princeza - 100 delova",
+    "optimized_name": "Puzzle svetlucave plava princeza 100 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133524,
+    "sku": "MS13199",
+    "category": "Društvene igre",
+    "current_name": "Puzzle džungla - 6 delova",
+    "optimized_name": "Puzzle džungla 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133537,
+    "sku": "MS13208",
+    "category": "Društvene igre",
+    "current_name": "Puzzle transport - 6 delova",
+    "optimized_name": "Puzzle transport 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133530,
+    "sku": "MS13215",
+    "category": "Društvene igre",
+    "current_name": "Puzzle morske životinje - 6 delova",
+    "optimized_name": "Puzzle morske životinje 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132644,
+    "sku": "MS20891",
+    "category": "Lutke",
+    "current_name": "Lutka beba od 25cm sa zvukovima",
+    "optimized_name": "Lutka beba od sa zvukovima 25cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133488,
+    "sku": "MS21930",
+    "category": "IGRAČKE",
+    "current_name": "Vodeni pištolj",
+    "optimized_name": "Dečija igračka Vodeni pištolj",
+    "changed": "DA"
+  },
+  {
+    "id": 133325,
+    "sku": "MS22644",
+    "category": "Oružje",
+    "current_name": "Pištolj sa zupčanicima",
+    "optimized_name": "Dečija igračka Pištolj sa zupčanicima",
+    "changed": "DA"
+  },
+  {
+    "id": 132906,
+    "sku": "MS23344",
+    "category": "Oružje",
+    "current_name": "Set pištolj sa mekanim strelicama",
+    "optimized_name": "Dečija igračka Set pištolj sa mekanim strelicama",
+    "changed": "DA"
+  },
+  {
+    "id": 133484,
+    "sku": "MS27888",
+    "category": "IGRAČKE",
+    "current_name": "Pištolj na vodu",
+    "optimized_name": "Dečija igračka Pištolj na vodu",
+    "changed": "DA"
+  },
+  {
+    "id": 133485,
+    "sku": "MS27932",
+    "category": "IGRAČKE",
+    "current_name": "Pištolj na vodu 24cm",
+    "optimized_name": "Dečija igračka Pištolj na vodu 24cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133360,
+    "sku": "MS29305",
+    "category": "Lutke",
+    "current_name": "Maymay lutka 30cm sa svetlom i muzikom",
+    "optimized_name": "Maymay lutka sa svetlom i muzikom 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133542,
+    "sku": "MS34726",
+    "category": "Društvene igre",
+    "current_name": "Puzzle bager - 58 delova",
+    "optimized_name": "Puzzle bager 58 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133546,
+    "sku": "MS34741",
+    "category": "Društvene igre",
+    "current_name": "Puzzle srećan autobus - 59 delova",
+    "optimized_name": "Puzzle srećan autobus 59 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132464,
+    "sku": "MS36218",
+    "category": "Igračke figure",
+    "current_name": "Figurine-Dragon Ball",
+    "optimized_name": "Akciona figura FigurineDragon Ball",
+    "changed": "DA"
+  },
+  {
+    "id": 133547,
+    "sku": "MS36256",
+    "category": "Društvene igre",
+    "current_name": "Puzzle vozila - 6 delova",
+    "optimized_name": "Puzzle vozila 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133276,
+    "sku": "MS36608",
+    "category": "Oružje",
+    "current_name": "Dečiji plastični pištolj sa maskom Zoro",
+    "optimized_name": "Dečija igračka Dečiji plastični pištolj sa maskom Zoro",
+    "changed": "DA"
+  },
+  {
+    "id": 133536,
+    "sku": "MS41118",
+    "category": "Društvene igre",
+    "current_name": "Puzzle svetlucave - princeza sa krilima - 100 delova",
+    "optimized_name": "Puzzle svetlucave princeza sa krilima 100 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133532,
+    "sku": "MS41125",
+    "category": "Društvene igre",
+    "current_name": "Puzzle svetlucave - princeza sa ptičicom - 100 delova",
+    "optimized_name": "Puzzle svetlucave princeza sa ptičicom 100 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132812,
+    "sku": "MS44997",
+    "category": "Oružje",
+    "current_name": "Puška pumparica",
+    "optimized_name": "Dečija igračka Puška pumparica",
+    "changed": "DA"
+  },
+  {
+    "id": 133543,
+    "sku": "MS45050",
+    "category": "Društvene igre",
+    "current_name": "Puzzle bajka - 6 delova",
+    "optimized_name": "Puzzle bajka 6 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133528,
+    "sku": "MS45261",
+    "category": "Društvene igre",
+    "current_name": "Puzzle koje svetle u mraku - svemir - 96 delova",
+    "optimized_name": "Puzzle koje svetle u mraku svemir 96 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133525,
+    "sku": "MS45297",
+    "category": "Društvene igre",
+    "current_name": "Puzzle farma - 39 delova",
+    "optimized_name": "Puzzle farma 39 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133523,
+    "sku": "MS45302",
+    "category": "Društvene igre",
+    "current_name": "Puzzle džungla - 39 delova",
+    "optimized_name": "Puzzle džungla 39 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132761,
+    "sku": "MS46548",
+    "category": "Oružje",
+    "current_name": "Pištolj sa lisicama",
+    "optimized_name": "Dečija igračka Pištolj sa lisicama",
+    "changed": "DA"
+  },
+  {
+    "id": 133526,
+    "sku": "MS47065",
+    "category": "Društvene igre",
+    "current_name": "Puzzle insekti - 60 delova",
+    "optimized_name": "Puzzle insekti 60 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132649,
+    "sku": "MS56083",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Emily",
+    "optimized_name": "Baby lutka Emily",
+    "changed": "DA"
+  },
+  {
+    "id": 132655,
+    "sku": "MS56125",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Mona",
+    "optimized_name": "Baby lutka Mona",
+    "changed": "DA"
+  },
+  {
+    "id": 132656,
+    "sku": "MS56152",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Sara",
+    "optimized_name": "Baby lutka Sara",
+    "changed": "DA"
+  },
+  {
+    "id": 132650,
+    "sku": "MS56185",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Lola",
+    "optimized_name": "Baby lutka Lola",
+    "changed": "DA"
+  },
+  {
+    "id": 132653,
+    "sku": "MS56227",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Mikel",
+    "optimized_name": "Baby lutka Mikel",
+    "changed": "DA"
+  },
+  {
+    "id": 132652,
+    "sku": "MS56535",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Mary",
+    "optimized_name": "Baby lutka Mary",
+    "changed": "DA"
+  },
+  {
+    "id": 132648,
+    "sku": "MS56562",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Bella",
+    "optimized_name": "Baby lutka Bella",
+    "changed": "DA"
+  },
+  {
+    "id": 132654,
+    "sku": "MS56750",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Mila",
+    "optimized_name": "Baby lutka Mila",
+    "changed": "DA"
+  },
+  {
+    "id": 132907,
+    "sku": "MS59411",
+    "category": "Oružje",
+    "current_name": "Set pištolj u kutiji",
+    "optimized_name": "Dečija igračka Set pištolj u kutiji",
+    "changed": "DA"
+  },
+  {
+    "id": 133527,
+    "sku": "MS65947",
+    "category": "Društvene igre",
+    "current_name": "Puzzle jednorog - 39 delova",
+    "optimized_name": "Puzzle jednorog 39 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132641,
+    "sku": "MS67256",
+    "category": "Muzičke igračke",
+    "current_name": "Lutka koja peva-30cm",
+    "optimized_name": "Lutka koja peva 30cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133529,
+    "sku": "MS71054",
+    "category": "Društvene igre",
+    "current_name": "Puzzle kuce - 35 delova",
+    "optimized_name": "Puzzle kuce 35 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133538,
+    "sku": "MS71085",
+    "category": "Društvene igre",
+    "current_name": "Puzzle šumske životinje - 35 delova",
+    "optimized_name": "Puzzle šumske životinje 35 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132643,
+    "sku": "MS71882",
+    "category": "Lutke",
+    "current_name": "Lutka beba sa kolicima-24cm",
+    "optimized_name": "Lutka beba sa kolicima 24cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132651,
+    "sku": "MS74211",
+    "category": "Lutke",
+    "current_name": "Baby lutka - Lulu",
+    "optimized_name": "Baby lutka Lulu",
+    "changed": "DA"
+  },
+  {
+    "id": 133486,
+    "sku": "MS75085",
+    "category": "IGRAČKE",
+    "current_name": "Pištolj na vodu 34cm",
+    "optimized_name": "Dečija igračka Pištolj na vodu 34cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133533,
+    "sku": "MS81455",
+    "category": "Društvene igre",
+    "current_name": "Puzzle svetlucave - jednorog - 45 delova",
+    "optimized_name": "Puzzle svetlucave jednorog 45 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133361,
+    "sku": "MS83446",
+    "category": "Lutke",
+    "current_name": "Maymay lutka 32cm sa zekom",
+    "optimized_name": "Maymay lutka sa zekom 32cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133487,
+    "sku": "MS84757",
+    "category": "IGRAČKE",
+    "current_name": "Pištolj na vodu 42cm",
+    "optimized_name": "Dečija igračka Pištolj na vodu 42cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133324,
+    "sku": "MS87338",
+    "category": "Oružje",
+    "current_name": "Pištolj sa svetlom i zvukom",
+    "optimized_name": "Dečija igračka Pištolj sa svetlom i zvukom",
+    "changed": "DA"
+  },
+  {
+    "id": 132646,
+    "sku": "MS89430",
+    "category": "Lutke",
+    "current_name": "Lutka beba 33cm sa 6 funkcija",
+    "optimized_name": "Lutka beba sa 6 funkcija 33cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132615,
+    "sku": "MZ57825",
+    "category": "Edukativne igračke",
+    "current_name": "LISCIANI CAROTINA EDUKATIVNA SLAGALICA BABY FARMA",
+    "optimized_name": "Lutka LISCIANI CAROTINA EDUKATIVNA SLAGALICA BABY FARMA",
+    "changed": "DA"
+  },
+  {
+    "id": 132676,
+    "sku": "MZ77892",
+    "category": "Društvene igre",
+    "current_name": "Mali Genije -Drustvena igra Velika Riznica Srbije",
+    "optimized_name": "Lutka Mali Genije Drustvena igra Velika Riznica Srbije",
+    "changed": "DA"
+  },
+  {
+    "id": 132675,
+    "sku": "MZ88539",
+    "category": "Društvene igre",
+    "current_name": "Mali Genije-Drustvena igra Istine i Laži",
+    "optimized_name": "Lutka Mali GenijeDrustvena igra Istine i Laži",
+    "changed": "DA"
+  },
+  {
+    "id": 132568,
+    "sku": "MZ91058",
+    "category": "Kreativni setovi",
+    "current_name": "Kreativni set-Napravi sat i narukvice",
+    "optimized_name": "Lutka Kreativni setNapravi sat i narukvice",
+    "changed": "DA"
+  },
+  {
+    "id": 132781,
+    "sku": "NL01076",
+    "category": "IGRAČKE",
+    "current_name": "Podne pazle",
+    "optimized_name": "Podne puzzle",
+    "changed": "DA"
+  },
+  {
+    "id": 132705,
+    "sku": "NS01776",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "NANO SPEED 1:4",
+    "optimized_name": "Nano speed 1:4",
+    "changed": "DA"
+  },
+  {
+    "id": 132712,
+    "sku": "OB41960",
+    "category": "IGRAČKE",
+    "current_name": "ODDBODS FUSE FIGURICE 45mm",
+    "optimized_name": "Oddbods fuse figurice 45mm",
+    "changed": "DA"
+  },
+  {
+    "id": 132713,
+    "sku": "OB41977",
+    "category": "Igračke figure",
+    "current_name": "ODDBODS - JEFF figurica",
+    "optimized_name": "Oddbods - jeff figurica",
+    "changed": "DA"
+  },
+  {
+    "id": 132714,
+    "sku": "OB41984",
+    "category": "Igračke figure",
+    "current_name": "ODDBODS - SLICK figurica",
+    "optimized_name": "Oddbods - slick figurica",
+    "changed": "DA"
+  },
+  {
+    "id": 132711,
+    "sku": "OB42622",
+    "category": "Igračke figure",
+    "current_name": "ODDBODS FIGURICA 30 mm",
+    "optimized_name": "Oddbods figurica 30 mm",
+    "changed": "DA"
+  },
+  {
+    "id": 132727,
+    "sku": "ON05013",
+    "category": "IGRAČKE",
+    "current_name": "PISTOLJ SET - DVOGLED, LISICE",
+    "optimized_name": "Pistolj set - dvogled i lisice",
+    "changed": "DA"
+  },
+  {
+    "id": 132949,
+    "sku": "ON25820",
+    "category": "IGRAČKE",
+    "current_name": "TRANSFORMERS AUTOBOTS",
+    "optimized_name": "Transformers autobots",
+    "changed": "DA"
+  },
+  {
+    "id": 132893,
+    "sku": "ON27347",
+    "category": "IGRAČKE",
+    "current_name": "SVETLECE LOPTICE CUPAVE DISP/30",
+    "optimized_name": "Svetlece loptice cupave",
+    "changed": "DA"
+  },
+  {
+    "id": 132307,
+    "sku": "ON30391",
+    "category": "IGRAČKE",
+    "current_name": "AUTIC 1:64",
+    "optimized_name": "Autic 1:64",
+    "changed": "DA"
+  },
+  {
+    "id": 132409,
+    "sku": "ON39953",
+    "category": "IGRAČKE",
+    "current_name": "DR SET ODELO",
+    "optimized_name": "Dr set odelo",
+    "changed": "DA"
+  },
+  {
+    "id": 132405,
+    "sku": "ON42011",
+    "category": "IGRAČKE",
+    "current_name": "DINDOLINO SA PATKICOM",
+    "optimized_name": "Dindolino sa patkicom",
+    "changed": "DA"
+  },
+  {
+    "id": 132998,
+    "sku": "ON47172",
+    "category": "IGRAČKE",
+    "current_name": "VRTESKA MUZICKA",
+    "optimized_name": "Vrteska muzicka",
+    "changed": "DA"
+  },
+  {
+    "id": 132407,
+    "sku": "ON50156",
+    "category": "Lutke",
+    "current_name": "Disney princeza Snežana-lutka",
+    "optimized_name": "Lutka Disney princeza Snežanalutka",
+    "changed": "DA"
+  },
+  {
+    "id": 132993,
+    "sku": "ON70188",
+    "category": "IGRAČKE",
+    "current_name": "VATROGASNI SET SA KACIGOM U MREZICI",
+    "optimized_name": "Vatrogasni set sa kacigom u mrezici",
+    "changed": "DA"
+  },
+  {
+    "id": 132511,
+    "sku": "ON70913",
+    "category": "IGRAČKE",
+    "current_name": "KAMION DJUBRETARAC NA BATERIJE",
+    "optimized_name": "Kamion djubretarac na baterije",
+    "changed": "DA"
+  },
+  {
+    "id": 133031,
+    "sku": "ON88528",
+    "category": "IGRAČKE",
+    "current_name": "ZVEČKA IC",
+    "optimized_name": "Zvečka ic",
+    "changed": "DA"
+  },
+  {
+    "id": 132890,
+    "sku": "ON91380",
+    "category": "IGRAČKE",
+    "current_name": "SPORT SET",
+    "optimized_name": "Sport set",
+    "changed": "DA"
+  },
+  {
+    "id": 132304,
+    "sku": "ON96312",
+    "category": "IGRAČKE",
+    "current_name": "AAUTO PULL BACK 1:43 BOX/12",
+    "optimized_name": "Aauto pull back 1:43",
+    "changed": "DA"
+  },
+  {
+    "id": 132308,
+    "sku": "ON96947",
+    "category": "IGRAČKE",
+    "current_name": "AUTO PULL BACK 1:43 BOX 1:12",
+    "optimized_name": "Auto pull back 1:43 box 1:12",
+    "changed": "DA"
+  },
+  {
+    "id": 132309,
+    "sku": "ON99375",
+    "category": "IGRAČKE",
+    "current_name": "AUTO PULL BACK 1:43 RACING",
+    "optimized_name": "Auto pull back 1:43 racing",
+    "changed": "DA"
+  },
+  {
+    "id": 132310,
+    "sku": "ON99917",
+    "category": "IGRAČKE",
+    "current_name": "AUTO PULL BACK 1:43 SUV",
+    "optimized_name": "Auto pull back 1:43 SUV",
+    "changed": "DA"
+  },
+  {
+    "id": 132725,
+    "sku": "PJ722042",
+    "category": "Društvene igre",
+    "current_name": "PIATNIK - 5 ODLIČNIH DRUŠTVENA IGRA",
+    "optimized_name": "Piatnik - 5 odličnih društvena igra",
+    "changed": "DA"
+  },
+  {
+    "id": 132726,
+    "sku": "PJ722646",
+    "category": "Društvene igre",
+    "current_name": "PIATNIK - MOJ PRVI ACTIVITY DRUŠTVENA IGRA",
+    "optimized_name": "Piatnik - moj prvi activity društvena igra",
+    "changed": "DA"
+  },
+  {
+    "id": 132729,
+    "sku": "PL138",
+    "category": "Edukativne igračke",
+    "current_name": "PLAY LAND BEZBEDNOST EDUKATIVNA IGRA",
+    "optimized_name": "Play land bezbednost edukativna igra",
+    "changed": "DA"
+  },
+  {
+    "id": 132878,
+    "sku": "PV2600",
+    "category": "Kreativni setovi",
+    "current_name": "SANDS ALIVE STARTER",
+    "optimized_name": "Sands alive starter",
+    "changed": "DA"
+  },
+  {
+    "id": 132879,
+    "sku": "PV2603",
+    "category": "Kreativni setovi",
+    "current_name": "SANDS ALIVE ZAMAK SET",
+    "optimized_name": "Sands alive zamak set",
+    "changed": "DA"
+  },
+  {
+    "id": 132880,
+    "sku": "PV2612",
+    "category": "Kreativni setovi",
+    "current_name": "SANDS ALIVE ZELENI",
+    "optimized_name": "Sands alive zeleni",
+    "changed": "DA"
+  },
+  {
+    "id": 132877,
+    "sku": "PV2616",
+    "category": "Kreativni setovi",
+    "current_name": "SANDS ALIVE POSLASTIČARNICA",
+    "optimized_name": "Sands alive poslastičarnica",
+    "changed": "DA"
+  },
+  {
+    "id": 132332,
+    "sku": "PZ10014",
+    "category": "Slagalice",
+    "current_name": "Podne pazle brojevi 32x32x1cm",
+    "optimized_name": "Podne puzzle Brojevi 32x32x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132297,
+    "sku": "PZ10028",
+    "category": "Slagalice",
+    "current_name": "Podne pazle alfabet 32x31x1cm",
+    "optimized_name": "Podne puzzle Alfabet 32x31x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133026,
+    "sku": "PZ10052",
+    "category": "Slagalice",
+    "current_name": "Podne pazle životinje- 32x32x1cm",
+    "optimized_name": "Podne puzzle Životinje- 32x32x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132723,
+    "sku": "PZ10090",
+    "category": "Slagalice",
+    "current_name": "Podne pazle školice",
+    "optimized_name": "Podne puzzle Školice",
+    "changed": "DA"
+  },
+  {
+    "id": 132995,
+    "sku": "PZ10168",
+    "category": "Slagalice",
+    "current_name": "Podne pazle voće i povrće-32x32x1cm",
+    "optimized_name": "Podne puzzle Voće i povrće-32x32x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133027,
+    "sku": "PZ10236",
+    "category": "Slagalice",
+    "current_name": "Podne pazle životinje- 32x32x1cm",
+    "optimized_name": "Podne puzzle Životinje- 32x32x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132996,
+    "sku": "PZ10250",
+    "category": "Slagalice",
+    "current_name": "Podne pazle vozila- 32x32x1cm",
+    "optimized_name": "Podne puzzle Vozila- 32x32x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133022,
+    "sku": "PZ10351",
+    "category": "IGRAČKE",
+    "current_name": "YOGA PODLOGA 600X1800X10mm crna",
+    "optimized_name": "Podne puzzle YOGA PODLOGA 600X1800X10mm crna",
+    "changed": "DA"
+  },
+  {
+    "id": 133023,
+    "sku": "PZ11648",
+    "category": "IGRAČKE",
+    "current_name": "YOGA PODLOGA 600X1800X5.5 crna",
+    "optimized_name": "Podne puzzle YOGA PODLOGA 600X1800X5.5 crna",
+    "changed": "DA"
+  },
+  {
+    "id": 132322,
+    "sku": "PZ21010",
+    "category": "Slagalice",
+    "current_name": "Podne pazle velike-60x60x1cm",
+    "optimized_name": "Podne puzzle Velike-60x60x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132994,
+    "sku": "PZ21034",
+    "category": "Slagalice",
+    "current_name": "Velike podne pazle- 60x60x1cm",
+    "optimized_name": "Podne puzzle Velike - 60x60x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132659,
+    "sku": "PZ30166",
+    "category": "Slagalice",
+    "current_name": "Podloga za igru mapa grada- 100x120cm",
+    "optimized_name": "Podne puzzle Podloga za igru mapa grada- 100x120cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132461,
+    "sku": "PZ30395",
+    "category": "IGRAČKE",
+    "current_name": "FARMA TRACK",
+    "optimized_name": "Podne puzzle FARMA TRACK",
+    "changed": "DA"
+  },
+  {
+    "id": 133052,
+    "sku": "PZ30524",
+    "category": "Slagalice",
+    "current_name": "PODLOGA 120 x 100cm - MAPA GRADA SA PUTEVIMA",
+    "optimized_name": "Podne puzzle PODLOGA 120 x 100cm - MAPA GRADA SA PUTEVIMA",
+    "changed": "DA"
+  },
+  {
+    "id": 133028,
+    "sku": "PZ30630",
+    "category": "Slagalice",
+    "current_name": "Podne pazle životinje-31X31x1cm",
+    "optimized_name": "Podne puzzle Životinje-31X31x1cm",
+    "changed": "DA"
+  },
+  {
+    "id": 132730,
+    "sku": "PZ30746",
+    "category": "Slagalice",
+    "current_name": "PODLOGA DINOSAURUS 120x100cm",
+    "optimized_name": "Podne puzzle PODLOGA DINOSAURUS 120x100cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133053,
+    "sku": "PZ30821",
+    "category": "Slagalice",
+    "current_name": "Puzzle oslikane – svet insekata",
+    "optimized_name": "Podne puzzle Puzzle oslikane – svet insekata",
+    "changed": "DA"
+  },
+  {
+    "id": 132569,
+    "sku": "PZ38070",
+    "category": "Slagalice",
+    "current_name": "Podne pazle kruška kućica-25x38cm",
+    "optimized_name": "Podne puzzle Kruška kućica-25x38cm",
+    "changed": "DA"
+  },
+  {
+    "id": 133051,
+    "sku": "PZ55169",
+    "category": "Slagalice",
+    "current_name": "Podne pazle sa ogradom",
+    "optimized_name": "Podne puzzle Sa ogradom",
+    "changed": "DA"
+  },
+  {
+    "id": 132459,
+    "sku": "PZ84985",
+    "category": "Slagalice",
+    "current_name": "Podne pazle blokovi- 96 kom",
+    "optimized_name": "Podne puzzle Blokovi- 96 kom",
+    "changed": "DA"
+  },
+  {
+    "id": 132404,
+    "sku": "RP31617",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "DIE-CAST ROY",
+    "optimized_name": "Die-cast roy",
+    "changed": "DA"
+  },
+  {
+    "id": 132403,
+    "sku": "RP31624",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "DIE-CAST POLI",
+    "optimized_name": "Die-cast poli",
+    "changed": "DA"
+  },
+  {
+    "id": 132402,
+    "sku": "RP31648",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "DIE-CAST DUMPOO",
+    "optimized_name": "Die-cast dumpoo",
+    "changed": "DA"
+  },
+  {
+    "id": 132400,
+    "sku": "RP31655",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "DIE-CAST BRUNER",
+    "optimized_name": "Die-cast bruner",
+    "changed": "DA"
+  },
+  {
+    "id": 132401,
+    "sku": "RP31679",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "DIE-CAST CLEANY",
+    "optimized_name": "Die-cast cleany",
+    "changed": "DA"
+  },
+  {
+    "id": 132869,
+    "sku": "RP32416",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "ROY - PAMETNO VOZILO",
+    "optimized_name": "Roy - pametno vozilo",
+    "changed": "DA"
+  },
+  {
+    "id": 132305,
+    "sku": "RP32423",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "AMBER - PAMETNO VOZILO",
+    "optimized_name": "Amber - pametno vozilo",
+    "changed": "DA"
+  },
+  {
+    "id": 132870,
+    "sku": "RP32720",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "ROY SA BENZINSKOM PUMPOM",
+    "optimized_name": "Roy sa benzinskom pumpom",
+    "changed": "DA"
+  },
+  {
+    "id": 132837,
+    "sku": "RS02006",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Mercedes-Benz G55 AMG",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Mercedes-Benz G55 AMG 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132862,
+    "sku": "RS03539",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar- BMW X6 1:24",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar BMW X6 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132839,
+    "sku": "RS04413",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Porsche Cayenne Turbo",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Porsche Cayenne Turbo 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132311,
+    "sku": "RS04499",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar- Metalni (DIE CAST) 1:43",
+    "optimized_name": "Metalni model automobila Rastar 1:43",
+    "changed": "DA"
+  },
+  {
+    "id": 132817,
+    "sku": "RS06332",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Mercedes SLS 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Mercedes SLS 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132813,
+    "sku": "RS06349",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Audi R8 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Audi R8 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132820,
+    "sku": "RS06547",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Rastar Range rover EVOQUE 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Range rover EVOQUE 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132819,
+    "sku": "RS06554",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Range Rover Evoque 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Range Rover Evoque 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132816,
+    "sku": "RS06936",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Lamborghini Sesto Elemento 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Lamborghini Sesto Elemento 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132846,
+    "sku": "RS06974",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 BMW M3",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar BMW M3 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132825,
+    "sku": "RS07025",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:12 Ferrari F1",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Ferrari F1 1:12",
+    "changed": "DA"
+  },
+  {
+    "id": 132830,
+    "sku": "RS07049",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 BMW I8",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar BMW I8 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132855,
+    "sku": "RS07063",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 RangeRover Evoque",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar RangeRover Evoque 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132845,
+    "sku": "RS07155",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Rastar Automobil-R/C 1:24 BMW I8",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobil- BMW I8 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132840,
+    "sku": "RS07209",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Range Rover Sport 2013 Version",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Range Rover Sport 2013 Version 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132823,
+    "sku": "RS07322",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 Bentley Continental",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Bentley Continental 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132844,
+    "sku": "RS07544",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:18 Off-Roader",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Off-Roader 1:18",
+    "changed": "DA"
+  },
+  {
+    "id": 132822,
+    "sku": "RS07568",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 BUGATTI Veyron",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar BUGATTI Veyron 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132815,
+    "sku": "RS07780",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Ford Shelby 500 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Ford Shelby 500 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132814,
+    "sku": "RS07810",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Bugatti Vyron 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Bugatti Vyron 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132818,
+    "sku": "RS07841",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C Porshe 918 Spider 1:14",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Porshe 918 Spider 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132824,
+    "sku": "RS07858",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 Porshe 918 Spider",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Porshe 918 Spider 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132821,
+    "sku": "RS08312",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip Rastar-R/C Cooper S Countryman 1:24",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - Cooper S Countryman 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132873,
+    "sku": "RS09258/12",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil za decu-Ride On AUDI TTS Roadster 12V",
+    "optimized_name": "Igračka automobil Rastar Automobil za decu-Ride On AUDI TTS Roadster 12V",
+    "changed": "DA"
+  },
+  {
+    "id": 132836,
+    "sku": "RS09951",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Mercedes-AMG GT3",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Mercedes-AMG GT3 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132828,
+    "sku": "RS10407",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 AUDI R8 LMS Performance 2015 Version",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar AUDI R8 LMS Performance 2015 Version 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132827,
+    "sku": "RS10421",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "R/C 1:14 AUDI R8 2015 Version",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar AUDI R8 2015 Version 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132835,
+    "sku": "RS10445",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 MclarenP1 GTR",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar MclarenP1 GTR 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132838,
+    "sku": "RS11206",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Pagani Huayra BC",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Pagani Huayra BC 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132302,
+    "sku": "RS11282",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Ferrari 488 GTB",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Ferrari 488 GTB 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132853,
+    "sku": "RS11381",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 Pagani Zonda R",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Pagani Zonda R 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132301,
+    "sku": "RS11503",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Bugatti Chiron",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Bugatti Chiron 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132847,
+    "sku": "RS11527",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:24 Bugatti Chiron",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Bugatti Chiron 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132850,
+    "sku": "RS13880",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip Rastar-R/C 1:24 Land Rover Defender",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - Land Rover Defender 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132833,
+    "sku": "RS14153",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip Rastar-R/C 1:14 Land Rover Defender",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - Land Rover Defender 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132303,
+    "sku": "RS14917",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Kamion Rastar-Mercedes-Benz Antos Fire Engine 1:24",
+    "optimized_name": "Igračka kamion Rastar Kamion -Mercedes-Benz Antos Fire Engine 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132831,
+    "sku": "RS15020",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Ferrari FXX K Evo",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Ferrari FXX K Evo 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132852,
+    "sku": "RS15211",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip Rastar-R/C 1:24 Mercedes-Benz G63",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - Mercedes-Benz G63 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132829,
+    "sku": "RS15259",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 Aventador Lamborghini SVJ",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Aventador Lamborghini SVJ 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132832,
+    "sku": "RS16096",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip Rastar-R/C 1:14 JEEP Wrangler JL",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - JEEP Wrangler JL 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132851,
+    "sku": "RS16386",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:24 McLaren Senna",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar McLaren Senna 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132834,
+    "sku": "RS16393",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-R/C 1:14 McLaren Senna",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar McLaren Senna 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132849,
+    "sku": "RS17925",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:24 Lamborghini Sian",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Lamborghini Sian 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132842,
+    "sku": "RS19486",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:18 BMW M8 GTE na sklapanje",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - BMW M8 GTE na sklapanje 1:18",
+    "changed": "DA"
+  },
+  {
+    "id": 132841,
+    "sku": "RS19615",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:16 Ferrari SF1000 na sklapanje",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Ferrari SF1000 na sklapanje 1:16",
+    "changed": "DA"
+  },
+  {
+    "id": 132296,
+    "sku": "RS20345",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-BMW i4 1:14",
+    "optimized_name": "Igračka automobil Rastar BMW i4 1:14",
+    "changed": "DA"
+  },
+  {
+    "id": 132826,
+    "sku": "RS20369",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:12 Mercedes-AMG F1 W11 EQ Performance",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Mercedes-AMG F1 W11 EQ Performance 1:12",
+    "changed": "DA"
+  },
+  {
+    "id": 132848,
+    "sku": "RS20468",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-Bugatti Divo R/C 1:24",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Bugatti Divo 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 133184,
+    "sku": "RS22394",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Formula RASTAR - R/C 1:12 McLaren F1 MCL36",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Formula - McLaren F1 MCL36 1:12",
+    "changed": "DA"
+  },
+  {
+    "id": 132843,
+    "sku": "RS22462",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil Rastar-McLaren F1 MCL36 R/C 1:18",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar McLaren F1 MCL36 1:18",
+    "changed": "DA"
+  },
+  {
+    "id": 132856,
+    "sku": "RS22875",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:26 Hummer EV",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Hummer EV 1:26",
+    "changed": "DA"
+  },
+  {
+    "id": 132854,
+    "sku": "RS22882",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobill Rastar-R/C 1:24 Porsche 911 GT2 RS Clubsport 25",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Automobill - Porsche 911 GT2 RS Clubsport 25 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 133185,
+    "sku": "RS23032",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Formula RASTAR - R/C 1:12 Oracle Red Bull Racing RB18",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Formula - Oracle Red Bull Racing RB18 1:12",
+    "changed": "DA"
+  },
+  {
+    "id": 133187,
+    "sku": "RS24633",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil RASTAR - R/C 1:24 BMW i5",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar BMW i5 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 133186,
+    "sku": "RS24671",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Džip RASTAR - R/C 1:24 BMW XM",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Džip - BMW XM 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 133188,
+    "sku": "RS24718",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Automobil RASTAR - R/C 1:24 Mercedes AMG GT2",
+    "optimized_name": "Auto na daljinsko upravljanje Rastar Mercedes AMG GT2 1:24",
+    "changed": "DA"
+  },
+  {
+    "id": 132883,
+    "sku": "SG92362",
+    "category": "IGRAČKE",
+    "current_name": "SLUGTERRA FIGURA-KESICA S3",
+    "optimized_name": "Slugterra figura-kesica s3",
+    "changed": "DA"
+  },
+  {
+    "id": 132938,
+    "sku": "SG99435",
+    "category": "IGRAČKE",
+    "current_name": "Slugterra pištolj S2",
+    "optimized_name": "Dečija igračka Slugterra pištolj S2",
+    "changed": "DA"
+  },
+  {
+    "id": 132939,
+    "sku": "SG99442",
+    "category": "IGRAČKE",
+    "current_name": "Slugterra pištolj+dodatak S2",
+    "optimized_name": "Dečija igračka Slugterra pištolj+dodatak S2",
+    "changed": "DA"
+  },
+  {
+    "id": 132940,
+    "sku": "SG99459",
+    "category": "IGRAČKE",
+    "current_name": "Slugterra veliki pištolj S2",
+    "optimized_name": "Dečija igračka Slugterra veliki pištolj S2",
+    "changed": "DA"
+  },
+  {
+    "id": 132616,
+    "sku": "SN6059467",
+    "category": "Igračke figure",
+    "current_name": "LJUBIMCI MINI IZNENADJENJA ASST",
+    "optimized_name": "Ljubimci mini iznenadjenja asst",
+    "changed": "DA"
+  },
+  {
+    "id": 132943,
+    "sku": "SP64400",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighter čigra",
+    "optimized_name": "Igračka zvrk Spin Fighter čigra",
+    "changed": "DA"
+  },
+  {
+    "id": 133563,
+    "sku": "SP96117",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends - Wind Spirit Animal",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Wind Spirit Animal",
+    "changed": "DA"
+  },
+  {
+    "id": 133477,
+    "sku": "SP98049",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Flaming Dragon",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Flaming Dragon",
+    "changed": "DA"
+  },
+  {
+    "id": 133480,
+    "sku": "SP98056",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Mighty Lion",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Mighty Lion",
+    "changed": "DA"
+  },
+  {
+    "id": 133483,
+    "sku": "SP98063",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends War God",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends War God",
+    "changed": "DA"
+  },
+  {
+    "id": 133482,
+    "sku": "SP98070",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Stormy Bull",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Stormy Bull",
+    "changed": "DA"
+  },
+  {
+    "id": 133481,
+    "sku": "SP98087",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Roaring King Kong",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Roaring King Kong",
+    "changed": "DA"
+  },
+  {
+    "id": 133478,
+    "sku": "SP98094",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Iron Dragon",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Iron Dragon",
+    "changed": "DA"
+  },
+  {
+    "id": 133475,
+    "sku": "SP98100",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Blade King",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Blade King",
+    "changed": "DA"
+  },
+  {
+    "id": 133476,
+    "sku": "SP98124",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Deluxe Set",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Deluxe Set",
+    "changed": "DA"
+  },
+  {
+    "id": 133479,
+    "sku": "SP98131",
+    "category": "IGRAČKE",
+    "current_name": "Spin Fighters Legends Magic Arena",
+    "optimized_name": "Igračka zvrk Spin Fighters Legends Magic Arena",
+    "changed": "DA"
+  },
+  {
+    "id": 133140,
+    "sku": "T02656",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 4 u 1- Patrolne šape",
+    "optimized_name": "Puzzle 4 u 1 Patrolne šape",
+    "changed": "DA"
+  },
+  {
+    "id": 132744,
+    "sku": "T04639",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-Svet",
+    "optimized_name": "Puzzle 1000 delova Svet",
+    "changed": "DA"
+  },
+  {
+    "id": 132742,
+    "sku": "T10395",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-London",
+    "optimized_name": "Puzzle 1000 delova London",
+    "changed": "DA"
+  },
+  {
+    "id": 132741,
+    "sku": "T10404",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-London panorama",
+    "optimized_name": "Puzzle 1000 delova London panorama",
+    "changed": "DA"
+  },
+  {
+    "id": 133110,
+    "sku": "T10442",
+    "category": "IGRAČKE",
+    "current_name": "PUZZL.1000ELEPH10442",
+    "optimized_name": "Puzzl.1000eleph10442",
+    "changed": "DA"
+  },
+  {
+    "id": 133107,
+    "sku": "T10522",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-Devojka sa bisernom minđušom",
+    "optimized_name": "Puzzle 1000 delova Devojka sa bisernom minđušom",
+    "changed": "DA"
+  },
+  {
+    "id": 132743,
+    "sku": "T10542",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-Mona Liza",
+    "optimized_name": "Puzzle 1000 delova Mona Liza",
+    "changed": "DA"
+  },
+  {
+    "id": 133108,
+    "sku": "T10557",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova-Ulice Londona",
+    "optimized_name": "Puzzle 1000 delova Ulice Londona",
+    "changed": "DA"
+  },
+  {
+    "id": 133106,
+    "sku": "T10742",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Surf na plaži - 1000 delova",
+    "optimized_name": "Puzzle Surf na plaži 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133113,
+    "sku": "T10774",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Tower Bridge London - 1000 delova",
+    "optimized_name": "Puzzle Tower Bridge London 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133109,
+    "sku": "T10803",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Čarobna kućica - 1000 delova",
+    "optimized_name": "Puzzle Čarobna kućica 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133111,
+    "sku": "T10805",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Vožnja Londonom - 1000 delova",
+    "optimized_name": "Puzzle Vožnja Londonom 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133375,
+    "sku": "T10812",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova - Muzej u Berlinu",
+    "optimized_name": "Puzzle 1000 delova Muzej u Berlinu",
+    "changed": "DA"
+  },
+  {
+    "id": 133376,
+    "sku": "T10814",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova - Dvorac Šverin u Nemačkoj",
+    "optimized_name": "Puzzle 1000 delova Dvorac Šverin u Nemačkoj",
+    "changed": "DA"
+  },
+  {
+    "id": 133112,
+    "sku": "T10860",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Krstarenje rekom - 1000 delova",
+    "optimized_name": "Puzzle Krstarenje rekom 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133115,
+    "sku": "T10883",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Park iz doba jure - 1000 delova",
+    "optimized_name": "Puzzle Park iz doba jure 1000 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133048,
+    "sku": "T13235",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 200 delova-Spiderman",
+    "optimized_name": "Puzzle 200 delova Spiderman",
+    "changed": "DA"
+  },
+  {
+    "id": 133473,
+    "sku": "T13331",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 200 delova - Stitch",
+    "optimized_name": "Puzzle 200 delova Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133469,
+    "sku": "T13353",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 200 delova - Minnie Mouse",
+    "optimized_name": "Puzzle 200 delova Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133465,
+    "sku": "T13355",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 200 delova - Konj",
+    "optimized_name": "Puzzle 200 delova Konj",
+    "changed": "DA"
+  },
+  {
+    "id": 133449,
+    "sku": "T14353",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 24 dela - Gabby's dollhouse",
+    "optimized_name": "Puzzle 24 dela Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 132746,
+    "sku": "T15374",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 160 delova-Frozen",
+    "optimized_name": "Puzzle 160 delova Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 133467,
+    "sku": "T15426",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 160 delova - Minnie Mouse",
+    "optimized_name": "Puzzle 160 delova Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 132740,
+    "sku": "T16387",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova-Minnie Mouse",
+    "optimized_name": "Puzzle 100 delova Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133474,
+    "sku": "T16404",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Automobili",
+    "optimized_name": "Puzzle 100 delova Automobili",
+    "changed": "DA"
+  },
+  {
+    "id": 133448,
+    "sku": "T16464",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Gabby's dollhouse",
+    "optimized_name": "Puzzle 100 delova Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133472,
+    "sku": "T16495",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Stitch",
+    "optimized_name": "Puzzle 100 delova Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133462,
+    "sku": "T16515",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Gabby's dollhouse",
+    "optimized_name": "Puzzle 100 delova Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133468,
+    "sku": "T16517",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Minnie Mouse",
+    "optimized_name": "Puzzle 100 delova Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133471,
+    "sku": "T16519",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Spiderman",
+    "optimized_name": "Puzzle 100 delova Spiderman",
+    "changed": "DA"
+  },
+  {
+    "id": 133470,
+    "sku": "T16520",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Patrolne šape",
+    "optimized_name": "Puzzle 100 delova Patrolne šape",
+    "changed": "DA"
+  },
+  {
+    "id": 133466,
+    "sku": "T16536",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Korgi pas",
+    "optimized_name": "Puzzle 100 delova Korgi pas",
+    "changed": "DA"
+  },
+  {
+    "id": 132739,
+    "sku": "T16538",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova-Brza trka",
+    "optimized_name": "Puzzle 100 delova Brza trka",
+    "changed": "DA"
+  },
+  {
+    "id": 132750,
+    "sku": "T17333",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova-Frozen",
+    "optimized_name": "Puzzle 60 delova Frozen",
+    "changed": "DA"
+  },
+  {
+    "id": 132751,
+    "sku": "T17360",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova-Minnie",
+    "optimized_name": "Puzzle 60 delova Minnie",
+    "changed": "DA"
+  },
+  {
+    "id": 133456,
+    "sku": "T17407",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova - Stitch",
+    "optimized_name": "Puzzle 60 delova Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133458,
+    "sku": "T17408",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova - Happy dog",
+    "optimized_name": "Puzzle 60 delova Happy dog",
+    "changed": "DA"
+  },
+  {
+    "id": 133459,
+    "sku": "T17412",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova - Mace",
+    "optimized_name": "Puzzle 60 delova Mace",
+    "changed": "DA"
+  },
+  {
+    "id": 133450,
+    "sku": "T17415",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 60 delova - Gabby's dollhouse",
+    "optimized_name": "Puzzle 60 delova Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133460,
+    "sku": "T18239",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova - Patrolne šape",
+    "optimized_name": "Puzzle 30 delova Patrolne šape",
+    "changed": "DA"
+  },
+  {
+    "id": 133453,
+    "sku": "T18302",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova - Minnie Mouse",
+    "optimized_name": "Puzzle 30 delova Minnie Mouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133451,
+    "sku": "T18334",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova - Vesela farma",
+    "optimized_name": "Puzzle 30 delova Vesela farma",
+    "changed": "DA"
+  },
+  {
+    "id": 132863,
+    "sku": "T20038",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "RICKY ZOOM BUS ASST",
+    "optimized_name": "Ricky zoom bus asst",
+    "changed": "DA"
+  },
+  {
+    "id": 132864,
+    "sku": "T20076A",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "RICKY ZOOM FIX IT DJ",
+    "optimized_name": "Ricky zoom fix it dj",
+    "changed": "DA"
+  },
+  {
+    "id": 133457,
+    "sku": "T23013",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 300 delova - Dinosaurusi",
+    "optimized_name": "Puzzle 300 delova Dinosaurusi",
+    "changed": "DA"
+  },
+  {
+    "id": 133455,
+    "sku": "T23036",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 300 delova - Spiderman",
+    "optimized_name": "Puzzle 300 delova Spiderman",
+    "changed": "DA"
+  },
+  {
+    "id": 133377,
+    "sku": "T26188",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 1000 delova - Tajanstveno dvorište",
+    "optimized_name": "Puzzle 1000 delova Tajanstveno dvorište",
+    "changed": "DA"
+  },
+  {
+    "id": 133135,
+    "sku": "T30246",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 300 delova-Transformers",
+    "optimized_name": "Puzzle 300 delova Transformers",
+    "changed": "DA"
+  },
+  {
+    "id": 133452,
+    "sku": "T34896",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 3 u 1 - Lilo & Stitch",
+    "optimized_name": "Puzzle 3 u 1 Lilo & Stitch",
+    "changed": "DA"
+  },
+  {
+    "id": 133380,
+    "sku": "T37613",
+    "category": "IGRAČKE",
+    "current_name": "PUZZL.500 MOST 37613",
+    "optimized_name": "Puzzl.500 most 37613",
+    "changed": "DA"
+  },
+  {
+    "id": 133379,
+    "sku": "T37616",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 500 delova - Memorije sa putovanja",
+    "optimized_name": "Puzzle 500 delova Memorije sa putovanja",
+    "changed": "DA"
+  },
+  {
+    "id": 133447,
+    "sku": "T40053",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 160 delova - Disney",
+    "optimized_name": "Puzzle 160 delova Disney",
+    "changed": "DA"
+  },
+  {
+    "id": 133454,
+    "sku": "T4355",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 24 dela - Pony",
+    "optimized_name": "Puzzle 24 dela Pony",
+    "changed": "DA"
+  },
+  {
+    "id": 133139,
+    "sku": "T43564",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 4 u 1- Pčelica Maja",
+    "optimized_name": "Puzzle 4 u 1 Pčelica Maja",
+    "changed": "DA"
+  },
+  {
+    "id": 132738,
+    "sku": "T43830",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Dino-4 u 1",
+    "optimized_name": "Puzzle Dino 4 u 1",
+    "changed": "DA"
+  },
+  {
+    "id": 133378,
+    "sku": "T45011",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 4000 delova - Proleće u Parizu",
+    "optimized_name": "Puzzle 4000 delova Proleće u Parizu",
+    "changed": "DA"
+  },
+  {
+    "id": 133138,
+    "sku": "T46138",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 4 u 1- LOL",
+    "optimized_name": "Puzzle 4 u 1 LOL",
+    "changed": "DA"
+  },
+  {
+    "id": 132749,
+    "sku": "T48538",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Frozen-3 u 1",
+    "optimized_name": "Puzzle Frozen 3 u 1",
+    "changed": "DA"
+  },
+  {
+    "id": 132745,
+    "sku": "T64176",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova-Disney princeze",
+    "optimized_name": "Puzzle 100 delova Disney princeze",
+    "changed": "DA"
+  },
+  {
+    "id": 132737,
+    "sku": "T64633",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova-Pony",
+    "optimized_name": "Puzzle 100 delova Pony",
+    "changed": "DA"
+  },
+  {
+    "id": 133105,
+    "sku": "T73796",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Tomas i drugari - 60 delova",
+    "optimized_name": "Puzzle Tomas i drugari 60 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133104,
+    "sku": "T74834",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Stitch - 500 delova",
+    "optimized_name": "Puzzle Stitch 500 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 133103,
+    "sku": "T74858",
+    "category": "Društvene igre",
+    "current_name": "Puzzle Bora Bora - 500 delova",
+    "optimized_name": "Puzzle Bora Bora 500 delova",
+    "changed": "DA"
+  },
+  {
+    "id": 132747,
+    "sku": "T82897",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova-Mickey i Paja patak",
+    "optimized_name": "Puzzle 30 delova Mickey i Paja patak",
+    "changed": "DA"
+  },
+  {
+    "id": 132748,
+    "sku": "T82996",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova-Pony",
+    "optimized_name": "Puzzle 30 delova Pony",
+    "changed": "DA"
+  },
+  {
+    "id": 133141,
+    "sku": "T83122",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 30 delova- Štrumfovi",
+    "optimized_name": "Puzzle 30 delova Štrumfovi",
+    "changed": "DA"
+  },
+  {
+    "id": 133461,
+    "sku": "T93661",
+    "category": "Društvene igre",
+    "current_name": "Drvene puzzle 50 delova - Spiderman",
+    "optimized_name": "Drvene puzzle 50 delova Spiderman",
+    "changed": "DA"
+  },
+  {
+    "id": 133463,
+    "sku": "T93983",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Gabby's dollhouse",
+    "optimized_name": "Puzzle 100 delova Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 133464,
+    "sku": "T93984",
+    "category": "Društvene igre",
+    "current_name": "Puzzle 100 delova - Gabby's dollhouse",
+    "optimized_name": "Puzzle 100 delova Gabby's dollhouse",
+    "changed": "DA"
+  },
+  {
+    "id": 132728,
+    "sku": "TF38989",
+    "category": "Igračke figure",
+    "current_name": "PLANES DRUZINA FOIL",
+    "optimized_name": "Planes druzina foil",
+    "changed": "DA"
+  },
+  {
+    "id": 132704,
+    "sku": "TW624702",
+    "category": "IGRAČKE",
+    "current_name": "NADO CRACK FIERY BLADE",
+    "optimized_name": "Nado crack fiery blade",
+    "changed": "DA"
+  },
+  {
+    "id": 132868,
+    "sku": "UN86016",
+    "category": "Vozila, letelice i garaže",
+    "current_name": "Motori RMZ",
+    "optimized_name": "Motori rmz",
+    "changed": "DA"
+  },
+  {
+    "id": 133011,
+    "sku": "WX84604",
+    "category": "IGRAČKE",
+    "current_name": "WINX FASHION FAIRY - ast 6",
+    "optimized_name": "Winx fashion fairy - ast 6",
+    "changed": "DA"
+  },
+  {
+    "id": 133024,
+    "sku": "ZG57195",
+    "category": "Igračke figure",
+    "current_name": "ZGUMEE PUZLE GUMICE 1:1",
+    "optimized_name": "Zgumee puzle gumice 1:1",
+    "changed": "DA"
+  },
+  {
+    "id": 133025,
+    "sku": "ZG57218",
+    "category": "Igračke figure",
+    "current_name": "ZGUMEE PUZLE GUMICE 1:6",
+    "optimized_name": "Zgumee puzle gumice 1:6",
+    "changed": "DA"
+  },
+  {
+    "id": 133030,
+    "sku": "ZO09423",
+    "category": "IGRAČKE",
+    "current_name": "ZOOBLES SVETLECI",
+    "optimized_name": "Zoobles svetleci",
+    "changed": "DA"
+  },
+  {
+    "id": 133029,
+    "sku": "ZO70211",
+    "category": "Igračke figure",
+    "current_name": "ZOOBLES SPECIAL",
+    "optimized_name": "Zoobles special",
+    "changed": "DA"
+  }
+]
