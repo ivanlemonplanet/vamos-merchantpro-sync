@@ -71,7 +71,9 @@ class MerchantProClient:
                 else:
                     raise RuntimeError("Prekoračen MerchantPro rate limit (429) i nakon svih pokušaja.")
 
-            resp.raise_for_status()
+            if resp.status_code >= 400:
+                raise RuntimeError(f"MerchantPro API greška ({resp.status_code}): {resp.text}")
+
             if resp.status_code == 204 or not resp.content:
                 return {}
             return resp.json()

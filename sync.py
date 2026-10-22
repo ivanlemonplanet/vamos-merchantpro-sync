@@ -123,8 +123,9 @@ def main():
     existing_by_ref = {str(p.get("ext_ref", "")).strip().upper(): p for p in existing_list if p.get("ext_ref")}
     log(f"Pronađeno {len(existing_by_ref)} postojećih proizvoda dobavljača na sajtu.")
 
-    log("\nPokrećem slanje na MerchantPro sajt...")
-    for p, xml_info, stock_qty in eligible_products:
+    total_count = len(eligible_products)
+    log(f"\nPokrećem slanje na MerchantPro sajt (ukupno artikala: {total_count})...")
+    for i, (p, xml_info, stock_qty) in enumerate(eligible_products, 1):
         sku = str(p.get("productCode", "")).strip()
         sku_upper = sku.upper()
         try:
@@ -138,17 +139,17 @@ def main():
             if existing:
                 merchantpro.update_product(existing["id"], payload)
                 updated += 1
-                log(f"  Ažuriran: {sku} - {payload['name']}")
+                log(f"  [{i}/{total_count}] Ažuriran: {sku} - {payload['name']}")
             else:
                 res = merchantpro.create_product(payload)
                 if res and res.get("data"):
                     existing_by_ref[sku_upper] = res["data"]
                 created += 1
-                log(f"  Kreiran: {sku} - {payload['name']}")
+                log(f"  [{i}/{total_count}] Kreiran: {sku} - {payload['name']}")
 
         except Exception as e:
             failed += 1
-            log(f"  GREŠKA za SKU {sku}: {e}")
+            log(f"  [{i}/{total_count}] GREŠKA za SKU {sku}: {e}")
 
     log(f"\n--- ZAVRŠENO LIVE AŽURIRANJE ---")
     log(f"Kreirano novih: {created} | Ažurirano postojećih: {updated} | Greške: {failed}")
