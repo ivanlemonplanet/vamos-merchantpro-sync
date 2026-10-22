@@ -22,6 +22,21 @@ def clean_text(text):
     return str(text).strip()
 
 
+def clean_product_name(name):
+    """
+    Čisti i optimizuje naziv proizvoda:
+    1. Uklanja višestruke razmake
+    2. Standardizuje razmere (npr. 1/24 -> 1:24, 1/14 -> 1:14)
+    3. Uklanja interne oznake pakovanja sa kraja naziva (npr. ' 1/1', ' 1/2', ' 1/6')
+    """
+    if not name:
+        return ""
+    cleaned = re.sub(r"\s+", " ", str(name)).strip()
+    cleaned = re.sub(r"\b1/(\d+)\b", r"1:\1", cleaned)
+    cleaned = re.sub(r"\s+1/\d+\b", "", cleaned)
+    return cleaned.strip(" -")
+
+
 def parse_weight(weight_str):
     """
     Parsira string težine (npr. '0.34 kg' ili '1.2') u float.
@@ -178,7 +193,7 @@ def build_merchantpro_payload(api_product, xml_info, stock=0, price_margin=1.20,
     Kreira konačan JSON payload za MerchantPro POST /products ili PATCH /products/{id}.
     """
     code = clean_text(api_product.get("productCode"))
-    title = clean_text(xml_info.get("title") if xml_info else api_product.get("productName"))
+    title = clean_product_name(xml_info.get("title") if xml_info else api_product.get("productName"))
     barcode = clean_text(api_product.get("barcode") or (xml_info.get("ean") if xml_info else ""))
 
     # Cena: Nabavna veleprodajna cena * marža (bez PDV-a za MerchantPro price_net)

@@ -54,6 +54,7 @@ def main():
     log("Analiziram i filtriram proizvode...")
     eligible_products = []
     excluded_counts = {}
+    seen_skus = set()
 
     for p in api_products:
         code = str(p.get("productCode", "")).strip()
@@ -69,6 +70,16 @@ def main():
 
         p_id = p.get("productId")
         stock_qty = stocks.get(p_id, 0)
+        if stock_qty <= 0:
+            excluded_counts["Lager je 0 (isključeno po nalogu)"] = excluded_counts.get("Lager je 0 (isključeno po nalogu)", 0) + 1
+            continue
+
+        sku_upper = code.upper()
+        if sku_upper in seen_skus:
+            excluded_counts["Duplikat po SKU šifri"] = excluded_counts.get("Duplikat po SKU šifri", 0) + 1
+            continue
+        seen_skus.add(sku_upper)
+
         eligible_products.append((p, xml_info, stock_qty))
 
     log("\n--- REZULTAT FILTRIRANJA ---")
@@ -107,11 +118,17 @@ def main():
     merchantpro = MerchantProClient()
     created, updated, failed = 0, 0, 0
 
+    log("\nPreuzimam postojeće proizvode dobavljača sa sajta...")
+    existing_list = merchantpro.get_products_by_supplier(supplier_id)
+    existing_by_ref = {str(p.get("ext_ref", "")).strip().upper(): p for p in existing_list if p.get("ext_ref")}
+    log(f"Pronađeno {len(existing_by_ref)} postojećih proizvoda dobavljača na sajtu.")
+
     log("\nPokrećem slanje na MerchantPro sajt...")
     for p, xml_info, stock_qty in eligible_products:
         sku = str(p.get("productCode", "")).strip()
+        sku_upper = sku.upper()
         try:
-            existing = merchantpro.find_product_by_ext_ref(sku)
+            existing = existing_by_ref.get(sku_upper)
             has_existing_images = bool(existing and (existing.get("images") or existing.get("image_id")))
 
             payload = build_merchantpro_payload(
@@ -123,7 +140,9 @@ def main():
                 updated += 1
                 log(f"  Ažuriran: {sku} - {payload['name']}")
             else:
-                merchantpro.create_product(payload)
+                res = merchantpro.create_product(payload)
+                if res and res.get("data"):
+                    existing_by_ref[sku_upper] = res["data"]
                 created += 1
                 log(f"  Kreiran: {sku} - {payload['name']}")
 
