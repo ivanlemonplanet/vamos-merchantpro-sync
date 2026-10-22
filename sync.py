@@ -84,11 +84,12 @@ def main():
 
     # 3. Prikaz uzorka pripremljenih payload-a
     margin = float(os.getenv("PRICE_MARGIN", 1.20))
-    log(f"\nPrimenjena marža na nabavnu cenu: {(margin - 1) * 100:.0f}% (faktor: {margin})")
+    supplier_id = int(os.getenv("VAMOS_SUPPLIER_ID", 205))
+    log(f"\nPrimenjena marža na nabavnu cenu: {(margin - 1) * 100:.0f}% (faktor: {margin}) | Dobavljač ID: {supplier_id}")
 
     log("\n--- PRIMERI PRIPREMLJENIH PROIZVODA ZA UVOZ ---")
     for i, (p, xml_info, stock_qty) in enumerate(eligible_products[:5], 1):
-        payload = build_merchantpro_payload(p, xml_info, stock=stock_qty, price_margin=margin)
+        payload = build_merchantpro_payload(p, xml_info, stock=stock_qty, price_margin=margin, supplier_id=supplier_id)
         vp_raw = p.get("vpData", {}).get("priceListValue", 0)
         source = xml_info.get("source") if xml_info else "samo_api"
         log(f"{i}. [{payload['sku']}] {payload['name']}")
@@ -114,7 +115,7 @@ def main():
             has_existing_images = bool(existing and (existing.get("images") or existing.get("image_id")))
 
             payload = build_merchantpro_payload(
-                p, xml_info, stock=stock_qty, price_margin=margin, include_images=not has_existing_images
+                p, xml_info, stock=stock_qty, price_margin=margin, supplier_id=supplier_id, include_images=not has_existing_images
             )
 
             if existing:

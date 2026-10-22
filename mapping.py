@@ -190,29 +190,32 @@ def build_merchantpro_payload(api_product, xml_info, stock=0, price_margin=1.20,
     brand = clean_text(xml_info.get("brand") if xml_info else api_product.get("mpData", {}).get("brandName"))
 
     payload = {
+        "type": "basic",
         "name": title,
         "sku": code,
         "ext_ref": code,
         "price_net": target_price_net,
-        "vat_rate": 20,
         "stock": max(0, int(stock)),
         "inventory_enabled": "on",
         "category_id": cat_id,
         "description": desc,
     }
 
-    if barcode:
-        payload["barcode"] = barcode
-
-    if brand:
-        payload["brand"] = brand
+    if barcode and barcode != "0":
+        payload["ean"] = barcode
 
     weight_val = parse_weight(xml_info.get("weight")) if xml_info else None
     if weight_val:
         payload["weight"] = weight_val
 
     if supplier_id:
-        payload["supplier_id"] = supplier_id
+        payload["suppliers"] = [
+            {
+                "supplier_id": supplier_id,
+                "part_number": code,
+                "is_available": 1 if stock > 0 else 0,
+            }
+        ]
 
     # Slike
     if include_images and xml_info and xml_info.get("image"):
