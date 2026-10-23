@@ -52,8 +52,8 @@ class MerchantProClient:
             time.sleep(MIN_DELAY_BETWEEN_CALLS - elapsed)
         self._last_call_time = time.time()
 
-    def _request(self, method, endpoint, max_retries=3, **kwargs):
-        backoff_delays = [2, 4, 8]
+    def _request(self, method, endpoint, max_retries=4, **kwargs):
+        backoff_delays = [3, 6, 12, 20]
         for attempt in range(max_retries + 1):
             self._throttle()
             resp = self.session.request(method, self.base_url + endpoint, timeout=60, **kwargs)

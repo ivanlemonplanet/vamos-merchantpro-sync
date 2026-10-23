@@ -110,7 +110,7 @@ def main():
                 updated += 1
                 status_desc = "RASPRODATO (0)" if target_stock == 0 else f"lager={target_stock}"
                 log(f"  Ažuriran ID {p_id} ({ext_ref}): {status_desc}, cena={target_price_net or current_price_net}")
-                time.sleep(0.3)
+                time.sleep(0.6)
             except Exception as e:
                 errors += 1
                 log(f"  GREŠKA pri ažuriranju ID {p_id} ({ext_ref}): {e}")
