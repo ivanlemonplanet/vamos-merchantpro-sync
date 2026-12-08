@@ -86,6 +86,8 @@ def main():
             target_stock = int(stocks.get(item_id, 0))
             vp_price = float(api_item.get("vpData", {}).get("priceListValue", 0))
             target_price_net = round(vp_price * margin, 2) if vp_price > 0 else None
+            if target_price_net is not None and (target_price_net * 1.2) < 500:
+                target_price_net = round(target_price_net * 2, 2)
 
         stock_changed = (current_stock != target_stock)
         inv_needs_enable = (current_inv != "on")
